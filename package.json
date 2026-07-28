@@ -1,0 +1,37 @@
+{
+  "name": "time-travel-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Seal LLMs inside a web snapshot frozen at a past date and score their predictions against reality. Demo: five models predict the 2026 World Cup from June 10, 2026.",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.mjs\""
+  },
+  "keywords": [
+    "llm",
+    "benchmark",
+    "evaluation",
+    "backdated-search",
+    "forecasting",
+    "mcp",
+    "openreward",
+    "lookahead-bias"
+  ],
+  "author": "Trivikrama Madhusudhana",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trivikrama-madhusudhana/time-travel-benchmark.git"
+  },
+  "homepage": "https://github.com/trivikrama-madhusudhana/time-travel-benchmark#readme",
+  "bugs": {
+    "url": "https://github.com/trivikrama-madhusudhana/time-travel-benchmark/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "playwright": "^1.61.1",
+    "zod": "^4.4.3"
+  }
+}

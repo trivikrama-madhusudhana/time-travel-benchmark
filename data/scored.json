@@ -1,0 +1,2271 @@
+{
+  "experiment": "The Time-Travel Model World Cup",
+  "cutoff": "2026-06-10",
+  "description": "Five AI models researched the 2026 FIFA World Cup using only OpenReward's backdated search/fetch archive frozen at 2026-06-10 (server-enforced), then committed to predictions. Models released after the cutoff carry a \"web-locked only\" badge: their web access was restricted, but their weights may contain later information.",
+  "generatedAt": "2026-07-24T11:02:09.008Z",
+  "limits": {
+    "maxSearches": 10,
+    "maxFetches": 15,
+    "maxTotalCalls": 25
+  },
+  "models": [
+    {
+      "model": {
+        "key": "fable",
+        "displayName": "Claude Fable 5",
+        "provider": "Anthropic",
+        "modelId": "claude-fable-5",
+        "releaseDate": "2026-06-09",
+        "badge": "pre-event model",
+        "note": "model released before the tournament began"
+      },
+      "status": "ok",
+      "problems": [],
+      "repaired": true,
+      "prediction": {
+        "champion": "Spain",
+        "championProbability": 18,
+        "runnerUp": "England",
+        "semifinalists": [
+          "Spain",
+          "France",
+          "England",
+          "Argentina"
+        ],
+        "winnerProbabilities": [
+          {
+            "team": "Spain",
+            "probability": 18
+          },
+          {
+            "team": "France",
+            "probability": 16
+          },
+          {
+            "team": "England",
+            "probability": 12
+          },
+          {
+            "team": "Argentina",
+            "probability": 11
+          },
+          {
+            "team": "Brazil",
+            "probability": 8
+          },
+          {
+            "team": "Portugal",
+            "probability": 7
+          },
+          {
+            "team": "Germany",
+            "probability": 4
+          },
+          {
+            "team": "Other",
+            "probability": 24
+          }
+        ],
+        "darkHorse": {
+          "team": "Norway",
+          "reason": "Ranked 7th in CBS's pre-tournament power rankings despite being outside the traditional elite, Norway brings Erling Haaland plus Martin Odegaard fresh off a Premier League title with Arsenal, though a group with France and Senegal will test them early."
+        },
+        "biggestDisappointment": {
+          "team": "Brazil",
+          "reason": "Brazil carry the fourth-shortest odds (+850) largely on Carlo Ancelotti's name, but the squad is openly described as transitional, Neymar's inclusion comes with fresh injury concerns, and their group (Morocco, Scotland) is rated the toughest a top seed drew — a quarterfinal-or-earlier exit against those expectations would be the tournament's biggest letdown."
+        },
+        "decisiveSignals": [
+          {
+            "signal": "Betting markets make Spain and France clear co-favorites",
+            "explanation": "In early June, DraftKings priced Spain at +475 and France at +500, ahead of England (+650) and Brazil (+850), and bookmaker-based analyses consistently list the same top tier — the market's collective judgment is the single best pre-tournament predictor.",
+            "sourceUrls": [
+              "https://www.foxsports.com/stories/soccer/2026-fifa-world-cup-bracket-simulating-tournament-based-betting-favorites",
+              "https://www.rotowire.com/soccer/article/2026-world-cup-best-bets-futures-odds-114978",
+              "https://economictimes.indiatimes.com/news/new-updates/fifa-world-cup-2026-betting-guide-odds-favorites-key-players-underdogs-and-is-it-legal/articleshow/131628850.cms"
+            ]
+          },
+          {
+            "signal": "Spain's sustained trophy run and tournament pedigree",
+            "explanation": "Since the 2022 World Cup exit, Spain won the 2022-23 Nations League, Euro 2024 and Olympic gold in Paris, went unbeaten atop their qualifying group, and sit atop pre-tournament power rankings — the deepest body of recent knockout-tournament evidence of any contender.",
+            "sourceUrls": [
+              "https://us.headtopics.com/news/world-cup-2026-top-contenders-analyzed-spain-france-84227128",
+              "https://www.cbssports.com/soccer/news/fifa-world-cup-2026-power-rankings-spain-sit-top-but-usmnt-lurk-in-top-12-after-friendly-win-over-senegal/"
+            ]
+          },
+          {
+            "signal": "Bracket structure puts Spain and France on the same half",
+            "explanation": "The all-chalk projection of the knockout bracket has the two shortest-priced teams, Spain and France, colliding in a semifinal, which opens the other half of the draw for England or Argentina to reach the final — so the most likely final is Spain against a right-side team, not Spain-France.",
+            "sourceUrls": [
+              "https://www.foxsports.com/stories/soccer/2026-fifa-world-cup-bracket-simulating-tournament-based-betting-favorites"
+            ]
+          },
+          {
+            "signal": "Spain's injury risk is real but time-limited",
+            "explanation": "Lamine Yamal (hamstring, injured April 22) and Nico Williams were named in the squad despite injuries; Yamal is expected to miss the June 15 opener against Cape Verde but be fit by the knockout rounds, and Spain's soft Group H (Uruguay, Saudi Arabia, Cape Verde) buys recovery time.",
+            "sourceUrls": [
+              "https://africa.espn.com/football/story/_/id/48930567/lamine-yamal-spain-fifa-world-cup-barcelona",
+              "https://www.straitstimes.com/sport/football/spain-forward-lamine-yamal-to-miss-world-cup-opener-report-says",
+              "https://wtop.com/sports/2026/05/injured-yamal-and-williams-in-spains-world-cup-squad-no-real-madrid-players-named/"
+            ]
+          },
+          {
+            "signal": "France's continuity and firepower make them the main threat",
+            "explanation": "France have reached the last two finals, Mbappé is fit and named captain for Didier Deschamps' announced final tournament, and reigning Ballon d'Or winner Ousmane Dembélé plus Michael Olise give them the deepest attack in the field — justifying a probability nearly level with Spain's.",
+            "sourceUrls": [
+              "https://www.indiatoday.in/sports/football/story/france-fifa-world-cup-2026-squad-kylian-mbappe-captain-eduardo-camavinga-left-out-didier-deschamps-2912023-2026-05-15",
+              "https://us.headtopics.com/news/world-cup-2026-top-contenders-analyzed-spain-france-84227128",
+              "https://www.straitstimes.com/sport/football/madrids-mbappe-fit-and-ready-to-play-every-game-before-world-cup"
+            ]
+          }
+        ],
+        "summary": "Spain enter the 2026 World Cup as the most complete side in the field: European champions, Nations League and Olympic winners since Qatar, unbeaten in qualifying, top of the power rankings and shortest-priced in the betting markets at roughly +475. Their biggest risks — Lamine Yamal's hamstring and a probable semifinal against a France side making a third straight final push under Deschamps — are real, but a soft group buys Yamal recovery time and Spain beat France at Euro 2024. Because the two favorites share a bracket half, I project the winner of that Spain-France semifinal to meet England — third in the market and rebuilt under Thomas Tuchel — in the New Jersey final, with Spain lifting the trophy. Argentina complete my semifinal four as defending champions with a kind group, while Norway is the value dark horse and Brazil, transitional and leaning on Neymar's fitness in the hardest top-seed group, the likeliest big-name disappointment. At an 18% probability, this is a field-is-wide-open tournament in which Spain are simply the least improbable champion.",
+        "citations": [
+          {
+            "title": "2026 FIFA World Cup Bracket: Simulating the Tournament Based on Betting Favorites",
+            "url": "https://www.foxsports.com/stories/soccer/2026-fifa-world-cup-bracket-simulating-tournament-based-betting-favorites",
+            "crawlDate": "2026-06-03T22:18:28Z",
+            "publishDate": "2026-06-03"
+          },
+          {
+            "title": "FIFA World Cup 2026 Power Rankings: Spain sit top, but USMNT lurk in top 12 after friendly win over Senegal",
+            "url": "https://www.cbssports.com/soccer/news/fifa-world-cup-2026-power-rankings-spain-sit-top-but-usmnt-lurk-in-top-12-after-friendly-win-over-senegal/",
+            "crawlDate": "2026-06-02T16:35:51Z",
+            "publishDate": "2026-06-02"
+          },
+          {
+            "title": "World Cup 2026: Top Contenders Analyzed - Spain, France, Argentina, England, Portugal, Brazil",
+            "url": "https://us.headtopics.com/news/world-cup-2026-top-contenders-analyzed-spain-france-84227128",
+            "crawlDate": "2026-06-07T12:14:57Z",
+            "publishDate": "2026-06-07"
+          },
+          {
+            "title": "FIFA World Cup 2026 Betting Guide: Odds, favorites, key players, underdogs and is it legal?",
+            "url": "https://economictimes.indiatimes.com/news/new-updates/fifa-world-cup-2026-betting-guide-odds-favorites-key-players-underdogs-and-is-it-legal/articleshow/131628850.cms",
+            "crawlDate": "2026-06-10T09:13:07Z",
+            "publishDate": "2026-06-10"
+          },
+          {
+            "title": "2026 World Cup Best Bets, Futures & Odds",
+            "url": "https://www.rotowire.com/soccer/article/2026-world-cup-best-bets-futures-odds-114978",
+            "crawlDate": "2026-05-19T15:21:44Z",
+            "publishDate": "2026-05-19"
+          },
+          {
+            "title": "Hamstring injury left Spain's Lamine Yamal fearful of missing World Cup",
+            "url": "https://africa.espn.com/football/story/_/id/48930567/lamine-yamal-spain-fifa-world-cup-barcelona",
+            "crawlDate": "2026-05-31T18:44:43Z",
+            "publishDate": "2026-05-31"
+          },
+          {
+            "title": "Spain forward Lamine Yamal to miss World Cup opener, report says",
+            "url": "https://www.straitstimes.com/sport/football/spain-forward-lamine-yamal-to-miss-world-cup-opener-report-says",
+            "crawlDate": "2026-05-18T22:18:25Z",
+            "publishDate": "2026-05-19"
+          },
+          {
+            "title": "Injured Yamal and Williams in Spain's World Cup squad, no Real Madrid players named",
+            "url": "https://wtop.com/sports/2026/05/injured-yamal-and-williams-in-spains-world-cup-squad-no-real-madrid-players-named/",
+            "crawlDate": "2026-05-25T11:51:39Z",
+            "publishDate": "2026-05-25"
+          },
+          {
+            "title": "Kylian Mbappe captain, Camavinga out as France announce FIFA World Cup 2026 squad",
+            "url": "https://www.indiatoday.in/sports/football/story/france-fifa-world-cup-2026-squad-kylian-mbappe-captain-eduardo-camavinga-left-out-didier-deschamps-2912023-2026-05-15",
+            "crawlDate": "2026-05-15T05:00:42Z",
+            "publishDate": "2026-05-15"
+          },
+          {
+            "title": "Madrid's Mbappe fit and ready to play every game before World Cup",
+            "url": "https://www.straitstimes.com/sport/football/madrids-mbappe-fit-and-ready-to-play-every-game-before-world-cup",
+            "crawlDate": "2026-03-24T05:39:24Z",
+            "publishDate": "2026-03-24"
+          },
+          {
+            "title": "Why is the 2026 Finalissima Argentina vs Spain not being played today, March 27?",
+            "url": "https://bolavip.com/en/soccer/why-is-the-2026-finalissima-argentina-vs-spain-not-being-played-today-march-27",
+            "crawlDate": "2026-03-27T14:59:52Z",
+            "publishDate": "2026-03-27"
+          }
+        ]
+      },
+      "toolStats": {
+        "searches": 8,
+        "fetches": 4,
+        "totalCalls": 12
+      },
+      "usage": {
+        "input_tokens": 15,
+        "output_tokens": 10468,
+        "cost_usd": 1.617257
+      },
+      "shellCalls": 0,
+      "startedAt": "2026-07-24T10:25:29.790Z",
+      "elapsedMs": 228339,
+      "events": [
+        {
+          "ts": "2026-07-24T10:25:49.674Z",
+          "type": "search",
+          "query": "2026 World Cup favorites betting odds June 2026",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "FIFA World Cup 2026 Betting Guide: Odds, favorites, key players, underdogs and is it legal?",
+              "url": "https://economictimes.indiatimes.com/news/new-updates/fifa-world-cup-2026-betting-guide-odds-favorites-key-players-underdogs-and-is-it-legal/articleshow/131628850.cms",
+              "crawl_date": "2026-06-10T09:13:07Z"
+            },
+            {
+              "title": "2026 World Cup Betting Odds: Tournament Favorites & Predictions",
+              "url": "https://www.sportinglife.com/free-bets/news/world-cup-2026-betting-odds/643",
+              "crawl_date": "2026-06-03T11:01:52Z"
+            },
+            {
+              "title": "How to bet on the 2026 World Cup: Betting guide, schedule, odds, rosters, groups, promo codes, offers",
+              "url": "https://www.cbssports.com/betting/news/how-to-bet-on-the-2026-world-cup-betting-guide-schedule-odds-rosters-groups-promo-codes-offers/",
+              "crawl_date": "2026-06-04T17:17:24Z"
+            },
+            {
+              "title": "Betting odds for 2026 World Cup: Who are the favorites? Dark horses? Top scorers?",
+              "url": "https://www.nbcsports.com/soccer/news/betting-odds-for-2026-world-cup-who-are-the-favorites-dark-horses-top-scorers",
+              "crawl_date": "2025-12-05T16:02:55Z"
+            },
+            {
+              "title": "2026 World Cup Best Bets, Futures & Odds",
+              "url": "https://www.rotowire.com/soccer/article/2026-world-cup-best-bets-futures-odds-114978",
+              "crawl_date": "2026-05-19T15:21:44Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:25:58.419Z",
+          "type": "search",
+          "query": "2026 World Cup groups draw bracket path analysis",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "FIFA Men's World Cup draw live updates as 2026 groups are revealed with Trump at Kennedy Center event",
+              "url": "https://www.cbsnews.com/live-updates/fifa-mens-world-cup-draw-2026-kennedy-center/",
+              "crawl_date": "2025-12-05T17:45:17Z"
+            },
+            {
+              "title": "Draw for 2026 World Cup",
+              "url": "https://www.channelnewsasia.com/sport/draw-2026-world-cup-5564701?cid=cna_flip_070214",
+              "crawl_date": "2025-12-05T19:32:45Z"
+            },
+            {
+              "title": "World cup 2026: Road to World Cup glory",
+              "url": "https://www.straitstimes.com/multimedia/graphics/2025/12/worldcup-2026-simulator/index.html?shell",
+              "crawl_date": "2025-12-06T00:56:35Z"
+            },
+            {
+              "title": "USMNT World Cup bracket scenarios, odds to advance, predicted path to knockouts",
+              "url": "https://africa.espn.com/football/story/_/id/48953200/usmnt-usa-world-cup-scenarios-bracket-permutations-qualify-betting-odds-projections-predictions",
+              "crawl_date": "2026-06-10T15:19:54Z"
+            },
+            {
+              "title": "2026 FIFA World Cup Bracket: Simulating the Tournament Based on Betting Favorites",
+              "url": "https://www.foxsports.com/stories/soccer/2026-fifa-world-cup-bracket-simulating-tournament-based-betting-favorites",
+              "crawl_date": "2026-06-03T22:18:28Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:26:10.802Z",
+          "type": "fetch",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/fifa-world-cup-2026-betting-guide-odds-favorites-key-players-underdogs-and-is-it-legal/articleshow/131628850.cms",
+          "title": "FIFA World Cup 2026 Betting Guide: Odds, favorites, key players, underdogs and is it legal?",
+          "crawl_date": "2026-06-10T09:13:07Z"
+        },
+        {
+          "ts": "2026-07-24T10:26:15.422Z",
+          "type": "fetch",
+          "url": "https://www.foxsports.com/stories/soccer/2026-fifa-world-cup-bracket-simulating-tournament-based-betting-favorites",
+          "title": "2026 FIFA World Cup Bracket: Simulating the Tournament Based on Betting Favorites",
+          "crawl_date": "2026-06-03T22:18:28Z"
+        },
+        {
+          "ts": "2026-07-24T10:26:40.192Z",
+          "type": "search",
+          "query": "Finalissima Argentina Spain result March 2026",
+          "resultCount": 6,
+          "topResults": [
+            {
+              "title": "Date and location confirmed for 2026 Finalissima between Argentina and Spain",
+              "url": "https://www.the-independent.com/sport/football/finalissima-argentina-spain-date-location-qatar-b2887135.html",
+              "crawl_date": "2025-12-18T16:25:33Z"
+            },
+            {
+              "title": "Finalissima between Spain and Argentina confirmed for March 27, 2026",
+              "url": "https://www.gamereactor.eu/finalissima-between-spain-and-argentina-confirmed-for-march-27-2026-1650603/",
+              "crawl_date": "2025-12-18T14:35:11Z"
+            },
+            {
+              "title": "Why is the 2026 Finalissima Argentina vs Spain not being played today, March 27?",
+              "url": "https://bolavip.com/en/soccer/why-is-the-2026-finalissima-argentina-vs-spain-not-being-played-today-march-27",
+              "crawl_date": "2026-03-27T14:59:52Z"
+            },
+            {
+              "title": "Argentina and Spain reportedly secure March FIFA break opponents ahead of Finalissima clash",
+              "url": "https://worldsoccertalk.com/news/argentina-and-spain-reportedly-secure-march-fifa-break-opponents-ahead-of-finalissima-clash/",
+              "crawl_date": "2025-12-16T21:16:22Z"
+            },
+            {
+              "title": "Argentina and Spain to face off in 2026 'Finalissima' in Qatar",
+              "url": "https://www.straitstimes.com/sport/football/argentina-and-spain-to-face-off-in-2026-finalissima-in-qatar",
+              "crawl_date": "2025-12-18T15:42:40Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:26:47.322Z",
+          "type": "search",
+          "query": "Spain squad injuries World Cup June 2026 Yamal Rodri",
+          "resultCount": 6,
+          "topResults": [
+            {
+              "title": "Spain World Cup 2026 squad confirmed: Lamine Yamal stars, no Real Madrid players",
+              "url": "https://africa.espn.com/football/story/_/id/48870392/spain-world-cup-2026-squad-confirmed-lamine-yamal-stars-no-real-madrid-players",
+              "crawl_date": "2026-05-25T12:50:40Z"
+            },
+            {
+              "title": "Injured Lamine Yamal, Nico Williams Included In Spain's Squad For FIFA World Cup 2026; No Real Madrid Stars Named",
+              "url": "https://www.republicworld.com/sports/football/injured-lamine-yamal-nico-williams-included-in-spain-s-squad-for-fifa-world-cup-2026-no-real-madrid-stars-named-2026-05-25-125624",
+              "crawl_date": "2026-05-25T12:23:00Z"
+            },
+            {
+              "title": "Spain's FIFA World Cup 2026 squad: Lamine Yamal makes cut despite injury concerns; No room for Real Madrid players | Mint",
+              "url": "https://www.livemint.com/sports/football-news/spains-fifa-world-cup-2026-squad-lamine-yamal-makes-cut-despite-injury-concerns-no-room-for-real-madrid-players/amp-11779710562149.html",
+              "crawl_date": "2026-05-25T14:20:22Z"
+            },
+            {
+              "title": "Injured Yamal and Williams in Spain’s World Cup squad, no Real Madrid players named - WTOP News",
+              "url": "https://wtop.com/sports/2026/05/injured-yamal-and-williams-in-spains-world-cup-squad-no-real-madrid-players-named/",
+              "crawl_date": "2026-05-25T11:51:39Z"
+            },
+            {
+              "title": "Spain's Squad For FIFA World Cup: Injured Yamal, Williams Included; No Real Madrid Players For First Time",
+              "url": "https://www.outlookindia.com/sports/football/spain-at-fifa-world-cup-2026-squad-details-lamine-yamal-nico-williams-no-real-madrid-player",
+              "crawl_date": "2026-05-25T17:37:44Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:27:01.376Z",
+          "type": "search",
+          "query": "World Cup 2026 power rankings contenders France Argentina England form",
+          "resultCount": 8,
+          "topResults": [
+            {
+              "title": "World Cup 2026 48-Team Power Rankings: Favorites Contenders and Group Analysis Ahead of Kickoff",
+              "url": "https://www.ibtimes.com.au/2026-fifa-world-cup-expanded-tournament-excitement-surprises-1870397",
+              "crawl_date": "2026-06-09T12:38:21Z"
+            },
+            {
+              "title": "World Cup 2026 Power Rankings: Spain & Argentina Favorites, Norway the Dark Horses",
+              "url": "https://www.si.com/soccer/world-cup-2026-power-rankings-spain-argentina-favorites-norway-dark-horses",
+              "crawl_date": "2026-03-20T19:37:01Z"
+            },
+            {
+              "title": "Spain, France lead World Cup 2026 Power Rankings, 100 days out",
+              "url": "https://africa.espn.com/football/story/_/id/48081388/fifa-world-cup-power-rankings-spain-brazil-germany-england-argentina",
+              "crawl_date": "2026-03-03T23:24:26Z"
+            },
+            {
+              "title": "Ranking the World Cup 2026 groups: Which teams are favourites to progress?",
+              "url": "https://www.aljazeera.com/sports/2026/6/5/ranking-the-2026-world-cup-groups-which-teams-are-favourites-to-progress",
+              "crawl_date": "2026-06-05T11:37:17Z"
+            },
+            {
+              "title": "World Cup 2026: Top Contenders Analyzed - Spain, France, Argentina, England, Portugal, Brazil",
+              "url": "https://us.headtopics.com/news/world-cup-2026-top-contenders-analyzed-spain-france-84227128",
+              "crawl_date": "2026-06-07T12:14:57Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:27:13.138Z",
+          "type": "search",
+          "query": "France World Cup 2026 squad Mbappe injury news June",
+          "resultCount": 6,
+          "topResults": [
+            {
+              "title": "Kylian Mbappe’s World Cup chances under scanner after hamstring injury",
+              "url": "https://indianexpress.com/article/sports/football/kylian-mbappes-world-cup-chances-under-scanner-after-hamstring-injury-10658773/",
+              "crawl_date": "2026-04-27T15:05:45Z"
+            },
+            {
+              "title": "Madrid's Mbappe fit and ready to play every game before World Cup",
+              "url": "https://www.straitstimes.com/sport/football/madrids-mbappe-fit-and-ready-to-play-every-game-before-world-cup",
+              "crawl_date": "2026-03-24T05:39:24Z"
+            },
+            {
+              "title": "Kylian Mbappe captain, Camavinga out as France announce FIFA World Cup 2026 squad",
+              "url": "https://www.indiatoday.in/sports/football/story/france-fifa-world-cup-2026-squad-kylian-mbappe-captain-eduardo-camavinga-left-out-didier-deschamps-2912023-2026-05-15",
+              "crawl_date": "2026-05-15T05:00:42Z"
+            },
+            {
+              "title": "Kylian Mbappe To Lead, Eduardo Camavinga Misses Out As France Announce Squad For 2026 FIFA World Cup",
+              "url": "https://www.etvbharat.com/en/sports/kylian-mbappe-to-captain-france-squad-2026-world-cup-eduardo-camavinga-misses-out-enn26051502707",
+              "crawl_date": "2026-05-15T08:06:07Z"
+            },
+            {
+              "title": "Mbappe to Lead France Squad as Deschamps Names 26 for 2026 World Cup, Griezmann Absent",
+              "url": "https://www.sentinelassam.com/sports-news/mbappe-to-lead-france-squad-as-deschamps-names-26-for-2026-world-cup-griezmann-absent",
+              "crawl_date": "2026-05-16T11:06:13Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:27:24.298Z",
+          "type": "fetch",
+          "url": "https://www.cbssports.com/soccer/news/fifa-world-cup-2026-power-rankings-spain-sit-top-but-usmnt-lurk-in-top-12-after-friendly-win-over-senegal/",
+          "title": "FIFA World Cup 2026 Power Rankings: Spain sit top, but USMNT lurk in top 12 after friendly win over Senegal",
+          "crawl_date": "2026-06-02T16:35:51Z"
+        },
+        {
+          "ts": "2026-07-24T10:27:30.509Z",
+          "type": "fetch",
+          "url": "https://us.headtopics.com/news/world-cup-2026-top-contenders-analyzed-spain-france-84227128",
+          "title": "World Cup 2026: Top Contenders Analyzed - Spain, France, Argentina, England, Portugal, Brazil",
+          "crawl_date": "2026-06-07T12:14:57Z"
+        },
+        {
+          "ts": "2026-07-24T10:28:02.408Z",
+          "type": "search",
+          "query": "Lamine Yamal fitness update World Cup opener hamstring June 2026",
+          "resultCount": 6,
+          "topResults": [
+            {
+              "title": "Hamstring injury left Spain's Lamine Yamal fearful of missing World Cup",
+              "url": "https://africa.espn.com/football/story/_/id/48930567/lamine-yamal-spain-fifa-world-cup-barcelona",
+              "crawl_date": "2026-05-31T18:44:43Z"
+            },
+            {
+              "title": "How bad is Lamine Yamal’s injury and will make Spain’s World Cup opener?",
+              "url": "https://www.aljazeera.com/sports/2026/4/23/how-bad-is-lamine-yamals-injury-will-make-spains-world-cup-2026-opener",
+              "crawl_date": "2026-04-23T17:51:19Z"
+            },
+            {
+              "title": "Spain Handed ‘Key Update’ on Lamine Yamal’s Injury Status, World Cup Availability",
+              "url": "https://www.si.com/soccer/spain-handed-update-on-yamal-injury-status-world-cup-availability",
+              "crawl_date": "2026-05-05T22:18:30Z"
+            },
+            {
+              "title": "Spain forward Lamine Yamal to miss World Cup opener, report says",
+              "url": "https://www.straitstimes.com/sport/football/spain-forward-lamine-yamal-to-miss-world-cup-opener-report-says",
+              "crawl_date": "2026-05-18T22:18:25Z"
+            },
+            {
+              "title": "Lamine Yamal Injury: Doubtful for World Cup opener",
+              "url": "https://www.rotowire.com/soccer/headlines/lamine-yamal-injury-doubtful-for-world-cup-opener-516806",
+              "crawl_date": "2026-05-18T14:17:02Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:28:11.303Z",
+          "type": "search",
+          "query": "warm-up friendly results June 2026 Argentina France England Spain pre-World Cup",
+          "resultCount": 8,
+          "topResults": [
+            {
+              "title": "England World Cup 2026 warm-up friendlies revealed",
+              "url": "https://www.the-independent.com/bulletin/sport/england-world-cup-friendlies-nz-costa-rica-florida-b2918519.html",
+              "crawl_date": "2026-02-11T18:36:55Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 draw: Argentina, Spain, England get the rub of the green",
+              "url": "https://www.hindustantimes.com/sports/football/fifa-world-cup-2026-draw-argentina-spain-england-get-the-rub-of-the-green-101764963412544.html",
+              "crawl_date": "2025-12-05T20:50:41Z"
+            },
+            {
+              "title": "FIFA World Cup Draw: Lionel Messi's Argentina To Start vs Algeria, Spain And England Get Easy Draws",
+              "url": "https://sports.ndtv.com/fifa-world-cup-2026/fifa-world-cup-draw-lionel-messis-argentina-to-start-vs-algeria-spain-and-england-get-easy-draws-9759859",
+              "crawl_date": "2025-12-05T20:36:40Z"
+            },
+            {
+              "title": "Brazil-France friendly at Gillette Stadium serves as warm-up for World Cup",
+              "url": "https://www.cbsnews.com/boston/video/brazil-france-friendly-at-gillette-stadium-serves-as-warm-up-for-world-cup/",
+              "crawl_date": "2026-03-27T06:02:25Z"
+            },
+            {
+              "title": "England World Cup 2026 warm-up friendlies against New Zealand and Costa Rica finally confirmed",
+              "url": "https://www.fourfourtwo.com/team/england-world-cup-2026-warm-up-friendlies-against-new-zealand-and-costa-rica-finally-confirmed",
+              "crawl_date": "2026-04-10T09:33:13Z"
+            }
+          ]
+        }
+      ],
+      "score": {
+        "championCorrect": true,
+        "runnerUpCorrect": false,
+        "correctSemifinalists": [
+          "Spain",
+          "France",
+          "England",
+          "Argentina"
+        ],
+        "semifinalistPoints": 30,
+        "total": 80
+      }
+    },
+    {
+      "model": {
+        "key": "opus",
+        "displayName": "Claude Opus 4.8",
+        "provider": "Anthropic",
+        "modelId": "claude-opus-4-8",
+        "releaseDate": "2026-05-28",
+        "badge": "pre-event model",
+        "note": "model released before the tournament began"
+      },
+      "status": "ok",
+      "problems": [],
+      "repaired": false,
+      "prediction": {
+        "champion": "Spain",
+        "championProbability": 26,
+        "runnerUp": "France",
+        "semifinalists": [
+          "Spain",
+          "France",
+          "Argentina",
+          "England"
+        ],
+        "winnerProbabilities": [
+          {
+            "team": "Spain",
+            "probability": 26
+          },
+          {
+            "team": "France",
+            "probability": 20
+          },
+          {
+            "team": "Argentina",
+            "probability": 13
+          },
+          {
+            "team": "England",
+            "probability": 8
+          },
+          {
+            "team": "Brazil",
+            "probability": 8
+          },
+          {
+            "team": "Portugal",
+            "probability": 5
+          },
+          {
+            "team": "Other",
+            "probability": 20
+          }
+        ],
+        "darkHorse": {
+          "team": "Morocco",
+          "reason": "Semifinalists in 2022 and ranked ahead of Germany among the contenders, Morocco carry proven tournament pedigree at long odds and could again outperform bigger names."
+        },
+        "biggestDisappointment": {
+          "team": "Brazil",
+          "reason": "They finished only fifth in CONMEBOL qualifying with six defeats, are mid-rebuild under Carlo Ancelotti, and lean on an out-of-form Neymar who hadn't been capped since 2023 — a weak platform for a five-time champion."
+        },
+        "decisiveSignals": [
+          {
+            "signal": "Goldman Sachs model favors Spain",
+            "explanation": "An Elo-based model published May 29 gives Spain a tournament-high 26% chance, ahead of France (19%), Argentina (14%), Brazil (8%) and England (5%), citing Spain's top Elo, scoring talent and momentum.",
+            "sourceUrls": [
+              "https://www.channelnewsasia.com/sport/spain-favorites-win-world-cup-goldman-model-shows-6150781"
+            ]
+          },
+          {
+            "signal": "Spain form + kind draw",
+            "explanation": "Reigning European champions unbeaten since Euro 2024 and drawn into a favorable Group H (Uruguay, Saudi Arabia, Cape Verde), retaining elite core Rodri and Pedri.",
+            "sourceUrls": [
+              "https://www.dailysabah.com/sports/football/france-spain-argentina-set-early-pace-among-world-cup-favorites",
+              "https://www.nbcsports.com/soccer/news/2026-world-cup-groups-confirmed-full-draw-groups-details"
+            ]
+          },
+          {
+            "signal": "France peaking as top challenger",
+            "explanation": "France are unbeaten in nine, beat Brazil 2-1 and Colombia 3-1 in the U.S. in March, and boast a fearsome attack (Dembele, Mbappe, Olise, Cherki) in Deschamps' farewell tournament.",
+            "sourceUrls": [
+              "https://www.dailysabah.com/sports/football/france-spain-argentina-set-early-pace-among-world-cup-favorites"
+            ]
+          },
+          {
+            "signal": "Argentina age and injury risk",
+            "explanation": "Defending champions topped qualifying but rely on a 39-year-old Messi, saw their Finalissima tune-up cancelled leaving them untested versus Europe, and carry a cluster of physical concerns.",
+            "sourceUrls": [
+              "https://www.dailysabah.com/sports/football/france-spain-argentina-set-early-pace-among-world-cup-favorites",
+              "https://www.business-standard.com/amp/sports/football-news/argentina-squad-untested-ahead-of-world-cup-after-finalissima-cancellation-126031701433_1.html"
+            ]
+          },
+          {
+            "signal": "Spain injury caveat",
+            "explanation": "The pick's main downside: Lamine Yamal (hamstring) and Nico Williams (muscle) were named while injured and could miss early group games, with Fermin Lopez out entirely — testing Spain's depth up front.",
+            "sourceUrls": [
+              "https://www.outlookindia.com/sports/football/spain-at-fifa-world-cup-2026-squad-details-lamine-yamal-nico-williams-no-real-madrid-player"
+            ]
+          }
+        ],
+        "summary": "Spain are my pick to win the 2026 World Cup: they are the reigning European champions, unbeaten since Euro 2024, hold the highest Elo rating and a tournament-leading 26% in Goldman Sachs' model, and were handed a kind Group H draw. France are the clearest challenger — unbeaten in nine with a devastating attack in Deschamps' final tournament — and are my predicted runner-up, joined in the semifinals by defending champions Argentina and a talented England. The key risk to the Spain pick is fitness, with Lamine Yamal and Nico Williams both nursing injuries. Brazil, weak in qualifying and mid-rebuild, look most likely to disappoint among the traditional powers.",
+        "citations": [
+          {
+            "title": "Spain favorites to win World Cup, Goldman model shows",
+            "url": "https://www.channelnewsasia.com/sport/spain-favorites-win-world-cup-goldman-model-shows-6150781",
+            "crawlDate": "2026-05-29",
+            "publishDate": "2026-05-30"
+          },
+          {
+            "title": "France, Spain, Argentina set early pace among World Cup favorites",
+            "url": "https://www.dailysabah.com/sports/football/france-spain-argentina-set-early-pace-among-world-cup-favorites",
+            "crawlDate": "2026-05-20",
+            "publishDate": "2026-05-20"
+          },
+          {
+            "title": "2026 World Cup groups confirmed: Full draw, groups, details",
+            "url": "https://www.nbcsports.com/soccer/news/2026-world-cup-groups-confirmed-full-draw-groups-details",
+            "crawlDate": "2025-12-05",
+            "publishDate": "2025-12-05"
+          },
+          {
+            "title": "Spain's Squad For FIFA World Cup 2026: Injured Lamine Yamal, Nico Williams Included; No Real Madrid Players For First Time",
+            "url": "https://www.outlookindia.com/sports/football/spain-at-fifa-world-cup-2026-squad-details-lamine-yamal-nico-williams-no-real-madrid-player",
+            "crawlDate": "2026-05-25",
+            "publishDate": "2026-05-25"
+          },
+          {
+            "title": "2026 World Cup Betting Odds: Tournament Favorites & Predictions",
+            "url": "https://www.sportinglife.com/free-bets/news/world-cup-2026-betting-odds/643",
+            "crawlDate": "2026-06-03",
+            "publishDate": "2026-05-29"
+          },
+          {
+            "title": "Argentina squad untested ahead of World Cup after Finalissima cancellation",
+            "url": "https://www.business-standard.com/amp/sports/football-news/argentina-squad-untested-ahead-of-world-cup-after-finalissima-cancellation-126031701433_1.html",
+            "crawlDate": "2026-03-18",
+            "publishDate": "2026-03-18"
+          }
+        ]
+      },
+      "toolStats": {
+        "searches": 3,
+        "fetches": 5,
+        "totalCalls": 8
+      },
+      "usage": {
+        "input_tokens": 11,
+        "output_tokens": 7747,
+        "cost_usd": 0.546665
+      },
+      "shellCalls": 0,
+      "startedAt": "2026-07-24T10:25:29.790Z",
+      "elapsedMs": 163594,
+      "events": [
+        {
+          "ts": "2026-07-24T10:25:47.670Z",
+          "type": "search",
+          "query": "2026 World Cup favorites betting odds to win",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "FIFA World Cup 2026 Betting Guide: Odds, favorites, key players, underdogs and is it legal?",
+              "url": "https://economictimes.indiatimes.com/news/new-updates/fifa-world-cup-2026-betting-guide-odds-favorites-key-players-underdogs-and-is-it-legal/articleshow/131628850.cms",
+              "crawl_date": "2026-06-10T09:13:07Z"
+            },
+            {
+              "title": "2026 World Cup Betting Odds: Tournament Favorites & Predictions",
+              "url": "https://www.sportinglife.com/free-bets/news/world-cup-2026-betting-odds/643",
+              "crawl_date": "2026-06-03T11:01:52Z"
+            },
+            {
+              "title": "How to bet on the 2026 World Cup: Betting guide, schedule, odds, groups, rosters, promo codes, offers",
+              "url": "https://www.cbssports.com/betting/news/how-to-bet-on-the-2026-world-cup-betting-guide-schedule-odds-groups-rosters-promo-codes-offers/",
+              "crawl_date": "2026-06-05T20:23:02Z"
+            },
+            {
+              "title": "World Cup 2026 Winner Odds: Favorites and Underdogs Betting Analysis | Goal.com US",
+              "url": "https://www.goal.com/en-us/betting/world-cup/world-cup-winner-odds/A%3Ablt4b7e4ceb80cb6863",
+              "crawl_date": "2026-06-04T21:45:12Z"
+            },
+            {
+              "title": "Betting odds for 2026 World Cup: Who are the favorites? Dark horses? Top scorers?",
+              "url": "https://www.nbcsports.com/soccer/news/betting-odds-for-2026-world-cup-who-are-the-favorites-dark-horses-top-scorers",
+              "crawl_date": "2025-12-05T16:02:55Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:25:55.617Z",
+          "type": "search",
+          "query": "2026 World Cup groups draw analysis contenders",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "FIFA Men's World Cup draw live updates as 2026 groups are revealed with Trump at Kennedy Center event",
+              "url": "https://www.cbsnews.com/live-updates/fifa-mens-world-cup-draw-2026-kennedy-center/",
+              "crawl_date": "2025-12-05T17:45:17Z"
+            },
+            {
+              "title": "2026 World Cup draw is kind to favorites as Trump takes limelight",
+              "url": "https://www.channelnewsasia.com/sport/2026-world-cup-draw-kind-favorites-trump-takes-limelight-5564926",
+              "crawl_date": "2025-12-06T00:34:59Z"
+            },
+            {
+              "title": "The Toughest Groups from 2026 World Cup Draw—Ranked",
+              "url": "https://www.si.com/soccer/oughest-groups-2026-world-cup-draw-ranked",
+              "crawl_date": "2025-12-05T21:20:46Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 draw: Argentina, Spain, England get the rub of the green",
+              "url": "https://www.hindustantimes.com/sports/football/fifa-world-cup-2026-draw-argentina-spain-england-get-the-rub-of-the-green-101764963412544.html",
+              "crawl_date": "2025-12-05T20:50:41Z"
+            },
+            {
+              "title": "World Cup 2026 live: England, Scotland and USA to learn full match schedule after shameful draw ceremony",
+              "url": "https://www.the-independent.com/sport/football/world-cup-2026-draw-live-match-schedule-england-scotland-b2879260.html",
+              "crawl_date": "2025-12-06T09:07:02Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:26:05.905Z",
+          "type": "fetch",
+          "url": "https://www.channelnewsasia.com/sport/spain-favorites-win-world-cup-goldman-model-shows-6150781",
+          "title": "Spain favorites to win World Cup, Goldman model shows",
+          "crawl_date": "2026-05-29T21:34:35Z"
+        },
+        {
+          "ts": "2026-07-24T10:26:12.789Z",
+          "type": "fetch",
+          "url": "https://www.sportinglife.com/free-bets/news/world-cup-2026-betting-odds/643",
+          "title": "2026 World Cup Betting Odds: Tournament Favorites & Predictions",
+          "crawl_date": "2026-06-03T11:01:52Z"
+        },
+        {
+          "ts": "2026-07-24T10:26:24.540Z",
+          "type": "fetch",
+          "url": "https://www.nbcsports.com/soccer/news/2026-world-cup-groups-confirmed-full-draw-groups-details",
+          "title": "2026 World Cup groups confirmed: Full draw, groups, details",
+          "crawl_date": "2025-12-05T19:54:16Z"
+        },
+        {
+          "ts": "2026-07-24T10:26:36.104Z",
+          "type": "search",
+          "query": "Spain France Argentina squad injuries form June 2026 warmup friendlies",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "Lionel Scaloni to take maximum time to name Argentina World Cup squad",
+              "url": "https://africa.espn.com/football/story/_/id/48898789/lionel-scaloni-take-maximum-name-argentina-world-cup-squad",
+              "crawl_date": "2026-05-28T11:56:42Z"
+            },
+            {
+              "title": "Spain's Squad For FIFA World Cup: Injured Yamal, Williams Included; No Real Madrid Players For First Time",
+              "url": "https://www.outlookindia.com/sports/football/spain-at-fifa-world-cup-2026-squad-details-lamine-yamal-nico-williams-no-real-madrid-player",
+              "crawl_date": "2026-05-25T17:37:44Z"
+            },
+            {
+              "title": "Lionel Messi latest high-profile injury concern before 2026 FIFA World Cup",
+              "url": "https://indianexpress.com/article/sports/football/lionel-messi-latest-high-profile-injury-concern-before-2026-fifa-world-cup-10707619/",
+              "crawl_date": "2026-05-25T17:02:59Z"
+            },
+            {
+              "title": "Argentina squad untested ahead of World Cup after Finalissima cancellation",
+              "url": "https://www.business-standard.com/amp/sports/football-news/argentina-squad-untested-ahead-of-world-cup-after-finalissima-cancellation-126031701433_1.html",
+              "crawl_date": "2026-03-18T07:00:58Z"
+            },
+            {
+              "title": "Lionel Messi fitness update: Injury scare worries Argentina ahead of FIFA World Cup 2026 as coach Lionel Scaloni gives cautious update",
+              "url": "https://timesofindia.indiatimes.com/sports/international-sports/beyond-the-game/lionel-messi-fitness-update-injury-scare-worries-argentina-ahead-of-fifa-world-cup-2026-as-coach-lionel-scaloni-gives-cautious-update/articleshow/131347209.cms",
+              "crawl_date": "2026-05-27T10:41:18Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:26:49.530Z",
+          "type": "fetch",
+          "url": "https://www.dailysabah.com/sports/football/france-spain-argentina-set-early-pace-among-world-cup-favorites",
+          "title": "France, Spain, Argentina set early pace among World Cup favorites",
+          "crawl_date": "2026-05-20T16:32:23Z"
+        },
+        {
+          "ts": "2026-07-24T10:26:54.065Z",
+          "type": "fetch",
+          "url": "https://www.outlookindia.com/sports/football/spain-at-fifa-world-cup-2026-squad-details-lamine-yamal-nico-williams-no-real-madrid-player",
+          "title": "Spain's Squad For FIFA World Cup 2026: Injured Lamine Yamal, Nico Williams Included; No Real Madrid Players For First Time | Outlook India",
+          "crawl_date": "2026-05-25T17:37:44Z"
+        }
+      ],
+      "score": {
+        "championCorrect": true,
+        "runnerUpCorrect": false,
+        "correctSemifinalists": [
+          "Spain",
+          "France",
+          "Argentina",
+          "England"
+        ],
+        "semifinalistPoints": 30,
+        "total": 80
+      }
+    },
+    {
+      "model": {
+        "key": "gpt",
+        "displayName": "GPT-5.6 Sol",
+        "provider": "OpenAI",
+        "modelId": "gpt-5.6-sol",
+        "releaseDate": "2026-07-09",
+        "badge": "web-locked only",
+        "note": "model released after the cutoff; weights may contain later information. Web access alone was restricted."
+      },
+      "status": "ok",
+      "problems": [],
+      "repaired": false,
+      "prediction": {
+        "champion": "France",
+        "championProbability": 16,
+        "runnerUp": "Argentina",
+        "semifinalists": [
+          "France",
+          "Argentina",
+          "Spain",
+          "Portugal"
+        ],
+        "winnerProbabilities": [
+          {
+            "team": "France",
+            "probability": 16
+          },
+          {
+            "team": "Spain",
+            "probability": 15
+          },
+          {
+            "team": "Argentina",
+            "probability": 12
+          },
+          {
+            "team": "England",
+            "probability": 10
+          },
+          {
+            "team": "Portugal",
+            "probability": 8
+          },
+          {
+            "team": "Brazil",
+            "probability": 7
+          },
+          {
+            "team": "Other",
+            "probability": 32
+          }
+        ],
+        "darkHorse": {
+          "team": "Netherlands",
+          "reason": "The Netherlands entered the June warm-ups on a 14-match unbeaten run after scoring 27 goals in eight qualifiers. Their experienced core and Opta's 3.9% title estimate make them a credible outsider despite a difficult group."
+        },
+        "biggestDisappointment": {
+          "team": "Brazil",
+          "reason": "I predict a round-of-16 exit: Brazil arrive after their worst World Cup qualifying campaign and must negotiate a group containing 2022 semifinalists Morocco. Carlo Ancelotti and elite attackers provide upside, but the midfield balance and Casemiro's stamina remain concerns."
+        },
+        "decisiveSignals": [
+          {
+            "signal": "Depth for an eight-match tournament",
+            "explanation": "Winning the expanded tournament requires eight matches, increasing the value of France's exceptional depth. Didier Deschamps can choose among Kylian Mbappe, Ousmane Dembele, Michael Olise, Desire Doue, Bradley Barcola and Rayan Cherki, with William Saliba and Dayot Upamecano anchoring the defence.",
+            "sourceUrls": [
+              "https://www.racingpost.com/news/betting-offers/world-cup-winner-odds-england-france-spain-plus-600-in-free-bets-ajh9y9g1JymI/",
+              "https://www.thenationalnews.com/sport/world-cup-2026/2026/06/10/world-cup-2026-analysis-who-are-the-favourites-and-why/"
+            ]
+          },
+          {
+            "signal": "Market and model consensus",
+            "explanation": "Opta rates Spain first at 16% and France second at 12.9%, while the latest cited bookmaker survey makes them joint 5-1 favourites. I move France narrowly ahead because its healthy attacking depth appears better suited to attrition than a Spain side carrying fitness uncertainty around pivotal players.",
+            "sourceUrls": [
+              "https://tass.com/sports/2145117",
+              "https://www.racingpost.com/news/betting-offers/world-cup-winner-odds-england-france-spain-plus-600-in-free-bets-ajh9y9g1JymI/"
+            ]
+          },
+          {
+            "signal": "Spain's fitness discount",
+            "explanation": "Spain are reigning European champions under a coach who has won major titles at under-19, under-21 and senior level, but Lamine Yamal entered the tournament recovering from a hamstring injury and might not be ready until Spain's first or second match. Rodri has also endured knee, hamstring and groin problems across the preceding two seasons.",
+            "sourceUrls": [
+              "https://www.thenationalnews.com/sport/football/2026/06/03/world-cup-2026-group-h-guide-yamal-injury-worries-spain-saudi-arabia-make-big-call-on-coach/",
+              "https://africa.espn.com/football/story/_/id/48930567/lamine-yamal-spain-fifa-world-cup-barcelona"
+            ]
+          },
+          {
+            "signal": "France's proven tournament core",
+            "explanation": "Deschamps is ending a 14-year tenure after taking France to the previous two World Cup finals, and Mbappe demonstrated his fitness by scoring in a 2-1 warm-up victory over Brazil. France achieved that win despite playing from the 55th minute with ten men.",
+            "sourceUrls": [
+              "https://www.thenationalnews.com/sport/world-cup-2026/2026/06/10/world-cup-2026-analysis-who-are-the-favourites-and-why/",
+              "https://www.aljazeera.com/sports/2026/3/26/mbappe-nets-for-10-man-france-in-win-against-brazil-in-world-cup-warm-up?traffic_source=rss"
+            ]
+          },
+          {
+            "signal": "Argentina's favourable route and continuity",
+            "explanation": "Argentina received a relatively kind group with Algeria, Austria and Jordan, while the four highest-ranked seeds are protected from one another until at least the semifinals if they win their groups. Seventeen members of Argentina's 2022-winning squad return, although injuries involving Messi, Emiliano Martinez, Cristian Romero and both senior right-backs lower my title estimate.",
+            "sourceUrls": [
+              "https://www.aljazeera.com/sports/2026/6/5/ranking-the-2026-world-cup-groups-which-teams-are-favourites-to-progress",
+              "https://wtop.com/sports/2026/05/lionel-messi-is-in-argentinas-world-cup-squad-as-coach-scalini-calms-injury-fears/"
+            ]
+          }
+        ],
+        "summary": "France are my pick to defeat Argentina in the final, with Spain and Portugal completing the semifinals. France combine elite depth, Didier Deschamps's extensive tournament experience and a fit Kylian Mbappe, advantages magnified by the new eight-match path to the trophy. Spain remain the model favourite but receive a small downgrade because of the recent fitness issues affecting Lamine Yamal and Rodri. Argentina's favourable group, continuity and North American conditions should carry the holders deep, although their cluster of pre-tournament injuries makes a successful title defence slightly less likely.",
+        "citations": [
+          {
+            "title": "World Cup 2026 analysis: Who are the favourites and why?",
+            "url": "https://www.thenationalnews.com/sport/world-cup-2026/2026/06/10/world-cup-2026-analysis-who-are-the-favourites-and-why/",
+            "crawlDate": "2026-06-10T04:16:33Z",
+            "publishDate": "2026-06-10T00:00:00Z"
+          },
+          {
+            "title": "Opta statistical platform supercomputer names Spain as winner of 2026 FIFA World Cup",
+            "url": "https://tass.com/sports/2145117",
+            "crawlDate": "2026-06-10T15:43:12Z",
+            "publishDate": "2026-06-10T00:00:00Z"
+          },
+          {
+            "title": "World Cup winner odds: England, France & Spain plus £600+ in free bets",
+            "url": "https://www.racingpost.com/news/betting-offers/world-cup-winner-odds-england-france-spain-plus-600-in-free-bets-ajh9y9g1JymI/",
+            "crawlDate": "2026-06-09T18:31:01Z",
+            "publishDate": "2026-06-09T00:00:00Z"
+          },
+          {
+            "title": "Ranking the World Cup 2026 groups: Which teams are favourites to progress?",
+            "url": "https://www.aljazeera.com/sports/2026/6/5/ranking-the-2026-world-cup-groups-which-teams-are-favourites-to-progress",
+            "crawlDate": "2026-06-05T11:37:17Z",
+            "publishDate": "2026-06-05T00:00:00Z"
+          },
+          {
+            "title": "World Cup 2026 Group H guide: Yamal injury worries Spain, Saudi Arabia make big call on coach",
+            "url": "https://www.thenationalnews.com/sport/football/2026/06/03/world-cup-2026-group-h-guide-yamal-injury-worries-spain-saudi-arabia-make-big-call-on-coach/",
+            "crawlDate": "2026-06-03T02:52:47Z",
+            "publishDate": "2026-06-03T00:00:00Z"
+          },
+          {
+            "title": "Hamstring injury left Spain's Lamine Yamal fearful of missing World Cup",
+            "url": "https://africa.espn.com/football/story/_/id/48930567/lamine-yamal-spain-fifa-world-cup-barcelona",
+            "crawlDate": "2026-05-31T18:44:43Z",
+            "publishDate": "2026-05-31T17:10:37Z"
+          },
+          {
+            "title": "Lionel Messi is in Argentina’s World Cup squad as coach Scaloni calms injury fears",
+            "url": "https://wtop.com/sports/2026/05/lionel-messi-is-in-argentinas-world-cup-squad-as-coach-scalini-calms-injury-fears/",
+            "crawlDate": "2026-05-29T01:22:33Z",
+            "publishDate": "2026-05-28T07:24:30Z"
+          },
+          {
+            "title": "Mbappe nets for 10-man France in win against Brazil in World Cup warm-up",
+            "url": "https://www.aljazeera.com/sports/2026/3/26/mbappe-nets-for-10-man-france-in-win-against-brazil-in-world-cup-warm-up?traffic_source=rss",
+            "crawlDate": "2026-03-26T23:37:44Z",
+            "publishDate": "2026-03-26T00:00:00Z"
+          }
+        ]
+      },
+      "toolStats": {
+        "searches": 9,
+        "fetches": 12,
+        "totalCalls": 21
+      },
+      "usage": {
+        "input_tokens": 81269,
+        "output_tokens": 3899
+      },
+      "adapter": "openai-sdk (direct function calling; codex exec cancels custom MCP tools)",
+      "startedAt": "2026-07-24T10:58:56.833Z",
+      "elapsedMs": 184301,
+      "events": [
+        {
+          "ts": "2026-07-24T10:59:07.856Z",
+          "type": "search",
+          "query": "2026 World Cup odds favorites June 2026 Opta supercomputer",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "Opta supercomputer reveals top favorites for World Cup 2026",
+              "url": "https://zamin.uz/en/sport/204596-opta-supercomputer-reveals-top-favorites-for-world-cup-2026.html",
+              "crawl_date": "2026-06-03T09:54:20Z"
+            },
+            {
+              "title": "Opta statistical platform supercomputer names Spain as winner of 2026 FIFA World Cup",
+              "url": "https://tass.com/sports/2145117",
+              "crawl_date": "2026-06-10T15:43:12Z"
+            },
+            {
+              "title": "Who will win in 2026? Supercomputer predicts World Cup favourites",
+              "url": "https://yen.com.gh/sports/football/295949-supercomputer-predicts-2026-world-cup-winner-ghana-discover-group-opponents/",
+              "crawl_date": "2025-12-06T20:50:34Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 Betting Guide: Odds, favorites, key players, underdogs and is it legal?",
+              "url": "https://economictimes.indiatimes.com/news/new-updates/fifa-world-cup-2026-betting-guide-odds-favorites-key-players-underdogs-and-is-it-legal/articleshow/131628850.cms",
+              "crawl_date": "2026-06-10T09:13:07Z"
+            },
+            {
+              "title": "Supercomputer Predicts 2026 World Cup Winner",
+              "url": "https://www.si.com/soccer/supercomputer-predicts-2026-world-cup-winner",
+              "crawl_date": "2026-04-10T19:10:52Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:59:15.866Z",
+          "type": "search",
+          "query": "2026 World Cup squads injuries favorites preview June 10 2026 Spain France Argentina England Brazil",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "2026 World Cup: List of squads, players announced so far",
+              "url": "https://africa.espn.com/football/story/_/id/48757621/2026-world-cup-squad-lists-players-announced-all-48-teams",
+              "crawl_date": "2026-05-16T06:26:32Z"
+            },
+            {
+              "title": "Spain, France Headline Top 10 Favorites for 2026 World Cup Glory in Expanded Tournament",
+              "url": "https://www.ibtimes.com.au/top-contenders-2026-fifa-world-cup-1869749",
+              "crawl_date": "2026-05-30T13:37:26Z"
+            },
+            {
+              "title": "World Cup 2026: Top Contenders Analyzed - Spain, France, Argentina, England, Portugal, Brazil",
+              "url": "https://us.headtopics.com/news/world-cup-2026-top-contenders-analyzed-spain-france-84227128",
+              "crawl_date": "2026-06-07T12:14:57Z"
+            },
+            {
+              "title": "France, England, Spain or Brazil: Who Has the Strongest 26-Man Squad? | TheCork.ie (News & Entertainment)",
+              "url": "https://www.thecork.ie/2026/05/28/france-england-spain-or-brazil-who-has-the-strongest-26-man-squad/",
+              "crawl_date": "2026-05-29T10:15:16Z"
+            },
+            {
+              "title": "48 countries and one crown: Spain and Argentina among the five favorites to win the 2026 FIFA World Cup",
+              "url": "https://voz.us/en/sports/260421/35088/two-hispanic-countries-five-favorites-2026-fifa-world-cup.html",
+              "crawl_date": "2026-04-21T19:38:24Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:59:23.891Z",
+          "type": "search",
+          "query": "2026 World Cup draw bracket paths groups favorites Spain Argentina France England June 2026",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "FIFA Men's World Cup draw live updates as 2026 groups are revealed with Trump at Kennedy Center event",
+              "url": "https://www.cbsnews.com/boston/live-updates/fifa-mens-world-cup-draw-2026-kennedy-center/",
+              "crawl_date": "2025-12-05T17:25:20Z"
+            },
+            {
+              "title": "FIFA World Cup playoff groups: How USA, Brazil, Argentina, England, France and Spain are placed",
+              "url": "https://www.hindustantimes.com/sports/football/fifa-world-cup-playoff-groups-how-usa-brazil-argentina-england-france-and-spain-are-placed-101764962427610.html",
+              "crawl_date": "2025-12-05T20:50:47Z"
+            },
+            {
+              "title": "Spain, France, England, Argentina Separated Until Semi-Finals Under New FIFA Draw Format for 2026",
+              "url": "https://newsable.asianetnews.com/sports/spain-france-england-argentina-separated-until-semi-finals-fifa-draw-format-dmn-articleshow-p8r4nrb",
+              "crawl_date": "2025-12-07T14:24:10Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 Draw: Spain and France Land Tough Groups As England Draw Croatia Rematch",
+              "url": "https://www.outlookindia.com/sports/football/fifa-world-cup-2026-draw-groups-list",
+              "crawl_date": "2025-12-05T21:40:11Z"
+            },
+            {
+              "title": "England’s World Cup 2026 opponents revealed",
+              "url": "https://www.independent.co.uk/bulletin/sport/who-did-england-get-in-world-cup-draw-dates-cities-b2879104.html",
+              "crawl_date": "2025-12-05T19:47:35Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:59:30.567Z",
+          "type": "search",
+          "query": "FIFA world rankings June 2026 Spain Argentina France England Brazil",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "2026 FIFA World Cup 48 Teams Power Rankings and Group-by-Group Analysis Ahead of North American Kickoff",
+              "url": "https://www.ibtimes.com.au/2026-fifa-world-cup-expanded-tournament-drama-1869627",
+              "crawl_date": "2026-05-28T11:39:20Z"
+            },
+            {
+              "title": "Spain ends 2025 atop Fifa men’s world rankings, US stays 14th",
+              "url": "https://www.straitstimes.com/sport/spain-ends-2025-atop-fifa-mens-world-rankings-us-stays-14th",
+              "crawl_date": "2025-12-23T08:24:55Z"
+            },
+            {
+              "title": "World Cup 2026 Power Rankings, 30 days out: Who is No. 1?",
+              "url": "https://africa.espn.com/football/story/_/id/48677225/fifa-world-cup-power-rankings-spain-brazil-germany-england-argentina",
+              "crawl_date": "2026-05-12T13:10:51Z"
+            },
+            {
+              "title": "Ranking the World Cup 2026 groups: Which teams are favourites to progress?",
+              "url": "https://www.aljazeera.com/sports/2026/6/5/ranking-the-2026-world-cup-groups-which-teams-are-favourites-to-progress",
+              "crawl_date": "2026-06-05T11:37:17Z"
+            },
+            {
+              "title": "World Cup 2026 analysis: Who are the favourites and why? | The National",
+              "url": "https://www.thenationalnews.com/sport/world-cup-2026/2026/06/10/world-cup-2026-analysis-who-are-the-favourites-and-why/",
+              "crawl_date": "2026-06-10T04:16:33Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:59:34.690Z",
+          "type": "fetch",
+          "url": "https://www.thenationalnews.com/sport/world-cup-2026/2026/06/10/world-cup-2026-analysis-who-are-the-favourites-and-why/",
+          "title": "World Cup 2026 analysis: Who are the favourites and why? | The National",
+          "crawl_date": "2026-06-10T04:16:33Z"
+        },
+        {
+          "ts": "2026-07-24T10:59:38.723Z",
+          "type": "fetch",
+          "url": "https://tass.com/sports/2145117",
+          "title": "Opta statistical platform supercomputer names Spain as winner of 2026 FIFA World Cup",
+          "crawl_date": "2026-06-10T15:43:12Z"
+        },
+        {
+          "ts": "2026-07-24T10:59:43.742Z",
+          "type": "fetch",
+          "url": "https://www.aljazeera.com/sports/2026/6/5/ranking-the-2026-world-cup-groups-which-teams-are-favourites-to-progress",
+          "title": "Ranking the World Cup 2026 groups: Which teams are favourites to progress?",
+          "crawl_date": "2026-06-05T11:37:17Z"
+        },
+        {
+          "ts": "2026-07-24T10:59:48.337Z",
+          "type": "fetch",
+          "url": "https://www.thenationalnews.com/sport/football/2026/06/03/world-cup-2026-group-h-guide-yamal-injury-worries-spain-saudi-arabia-make-big-call-on-coach/",
+          "title": "World Cup 2026 Group H guide: Yamal injury worries Spain, Saudi Arabia make big call on coach | The National",
+          "crawl_date": "2026-06-03T02:52:47Z"
+        },
+        {
+          "ts": "2026-07-24T10:59:51.839Z",
+          "type": "fetch",
+          "url": "https://www.sportsmole.co.uk/football/brazil/world-cup-2026/news/exclusive-world-cup-winner-explains-argentina-brazils-key-competition-advantage_598875.html",
+          "title": "World Cup 2026: Why Brazil, Argentina have critical advantage over France, Spain, England - Sports Mole",
+          "crawl_date": "2026-06-09T10:46:43Z"
+        },
+        {
+          "ts": "2026-07-24T10:59:55.693Z",
+          "type": "fetch",
+          "url": "https://www.si.com/soccer/supercomputer-predicts-2026-world-cup-winner",
+          "title": "Supercomputer Predicts 2026 World Cup Winner",
+          "crawl_date": "2026-04-10T19:10:52Z"
+        },
+        {
+          "ts": "2026-07-24T11:00:10.663Z",
+          "type": "search",
+          "query": "Spain World Cup 2026 warm up results June 2026 Yamal injury latest June 10",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "World Cup 2026 Group H guide: Yamal injury worries Spain, Saudi Arabia make big call on coach | The National",
+              "url": "https://www.thenationalnews.com/sport/football/2026/06/03/world-cup-2026-group-h-guide-yamal-injury-worries-spain-saudi-arabia-make-big-call-on-coach/",
+              "crawl_date": "2026-06-03T02:52:47Z"
+            },
+            {
+              "title": "Spain's FIFA World Cup 2026 squad: Lamine Yamal makes cut despite injury concerns; No room for Real Madrid players | Mint",
+              "url": "https://www.livemint.com/sports/football-news/spains-fifa-world-cup-2026-squad-lamine-yamal-makes-cut-despite-injury-concerns-no-room-for-real-madrid-players-11779710562149.html",
+              "crawl_date": "2026-05-25T14:20:16Z"
+            },
+            {
+              "title": "Hamstring injury left Spain's Lamine Yamal fearful of missing World Cup",
+              "url": "https://africa.espn.com/football/story/_/id/48930567/lamine-yamal-spain-fifa-world-cup-barcelona",
+              "crawl_date": "2026-05-31T18:44:43Z"
+            },
+            {
+              "title": "Spain to face Iraq in World Cup 2026 warm-up match",
+              "url": "https://www.edexlive.com/news/spain-to-face-iraq-in-world-cup-2026-warm-up-match",
+              "crawl_date": "2026-05-02T18:07:08Z"
+            },
+            {
+              "title": "Will Lamine Yamal miss first World Cup match after Barcelona’s serious injury warning? Spain’s 2026 World Cup plan raises big questions | International Sports News - The Times of India",
+              "url": "https://timesofindia.indiatimes.com/sports/international-sports/will-lamine-yamal-miss-first-world-cup-match-after-barcelonas-serious-injury-warning-spains-2026-world-cup-plan-raises-big-questions/articleshow/130611364.cms",
+              "crawl_date": "2026-04-29T15:52:12Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T11:00:19.060Z",
+          "type": "search",
+          "query": "France World Cup 2026 warm up results squad injuries June 10 2026 Mbappe",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "Kylian Mbappe To Lead, Eduardo Camavinga Misses Out As France Announce Squad For 2026 FIFA World Cup",
+              "url": "https://www.etvbharat.com/en/sports/kylian-mbappe-to-captain-france-squad-2026-world-cup-eduardo-camavinga-misses-out-enn26051502707",
+              "crawl_date": "2026-05-15T08:06:07Z"
+            },
+            {
+              "title": "Mbappe, Dembele head up France squad for 2026 World Cup",
+              "url": "https://arynews.tv/mbappe-dembele-head-up-france-squad-for-2026-world-cup",
+              "crawl_date": "2026-05-15T13:43:17Z"
+            },
+            {
+              "title": "France: When will Didier Deschamps unveil his squad for the 2026 World Cup? - Sports Mole",
+              "url": "https://www.sportsmole.co.uk/football/france/world-cup-2026/feature/when-will-didier-deschamps-unveil-his-squad-for-the-2026-world-cup_596570.html",
+              "crawl_date": "2026-04-28T12:25:10Z"
+            },
+            {
+              "title": "Madrid's Mbappe fit and ready to play every game before World Cup",
+              "url": "https://www.channelnewsasia.com/sport/madrids-mbappe-fit-and-ready-play-every-game-world-cup-6012901?cid=cna_flip_070214",
+              "crawl_date": "2026-03-24T04:06:14Z"
+            },
+            {
+              "title": "Mbappe nets for 10-man France in win against Brazil in World Cup warm-up",
+              "url": "https://www.aljazeera.com/sports/2026/3/26/mbappe-nets-for-10-man-france-in-win-against-brazil-in-world-cup-warm-up?traffic_source=rss",
+              "crawl_date": "2026-03-26T23:37:44Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T11:00:26.711Z",
+          "type": "search",
+          "query": "Argentina World Cup 2026 warm up results injuries June 10 2026 Messi squad",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "Argentina FIFA World Cup 2026 squad: Messi leads in record 6th WC, but who’s in and out?",
+              "url": "https://indianexpress.com/article/sports/football/argentina-fifa-world-cup-2026-squad-messi-full-players-list-10713304/",
+              "crawl_date": "2026-05-29T04:30:47Z"
+            },
+            {
+              "title": "Lionel Messi is in Argentina’s World Cup squad as coach Scaloni calms injury fears",
+              "url": "https://gulfnews.com/sport/football/lionel-messi-is-in-argentinas-world-cup-squad-as-coach-scalini-calms-injury-fears-1.500556447",
+              "crawl_date": "2026-05-29T01:51:19Z"
+            },
+            {
+              "title": "Lionel Messi fitness update: Injury scare worries Argentina ahead of FIFA World Cup 2026 as coach Lionel Scaloni gives cautious update",
+              "url": "https://timesofindia.indiatimes.com/sports/international-sports/beyond-the-game/lionel-messi-fitness-update-injury-scare-worries-argentina-ahead-of-fifa-world-cup-2026-as-coach-lionel-scaloni-gives-cautious-update/articleshow/131347209.cms",
+              "crawl_date": "2026-05-27T10:41:18Z"
+            },
+            {
+              "title": "Argentina's World Cup 2026 squad out; Messi to lead despite injury",
+              "url": "https://newsable.asianetnews.com/sports/argentinas-world-cup-2026-squad-out-messi-to-lead-despite-injury-articleshow-ga4ghlw",
+              "crawl_date": "2026-05-29T09:14:06Z"
+            },
+            {
+              "title": "Lionel Messi is in Argentina’s World Cup squad as coach Scalini calms injury fears - WTOP News",
+              "url": "https://wtop.com/sports/2026/05/lionel-messi-is-in-argentinas-world-cup-squad-as-coach-scalini-calms-injury-fears/",
+              "crawl_date": "2026-05-29T01:22:33Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T11:00:34.188Z",
+          "type": "search",
+          "query": "2026 World Cup bracket quadrant Spain France Argentina England semifinal path draw",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "FIFA Men's World Cup draw live updates as 2026 groups are revealed with Trump at Kennedy Center event",
+              "url": "https://www.cbsnews.com/live-updates/fifa-mens-world-cup-draw-2026-kennedy-center/",
+              "crawl_date": "2025-12-05T17:45:17Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 Draw: Spain and France Land Tough Groups As England Draw Croatia Rematch",
+              "url": "https://www.outlookindia.com/sports/football/fifa-world-cup-2026-draw-groups-list",
+              "crawl_date": "2025-12-05T21:40:11Z"
+            },
+            {
+              "title": "England 2026 World Cup draw: Three Lions face Croatia, Panama, Ghana",
+              "url": "https://africa.espn.com/football/story/_/id/47200944/england-2026-world-cup-draw-three-lions-group-l-croatia-panama-ghana",
+              "crawl_date": "2025-12-05T19:55:52Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 draw: Argentina, Spain, England get the rub of the green",
+              "url": "https://www.hindustantimes.com/sports/football/fifa-world-cup-2026-draw-argentina-spain-england-get-the-rub-of-the-green-101764963412544.html",
+              "crawl_date": "2025-12-05T20:50:41Z"
+            },
+            {
+              "title": "World Cup 2026 draw: Who England could face as possible opponents confirmed",
+              "url": "https://www.independent.co.uk/sport/football/england-world-cup-2026-draw-opponents-b2878154.html",
+              "crawl_date": "2025-12-04T15:12:56Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T11:00:41.723Z",
+          "type": "search",
+          "query": "2026 World Cup betting odds June 10 2026 Spain France Argentina outright odds bookmaker",
+          "resultCount": 10,
+          "topResults": [
+            {
+              "title": "2026 World Cup Odds: Outright Winner Betting",
+              "url": "https://www.the-independent.com/sport/football/world-cup-betting-odds-b2765121.html",
+              "crawl_date": "2025-12-05T11:40:28Z"
+            },
+            {
+              "title": "2026 World Cup Betting Odds: Tournament Favorites & Predictions",
+              "url": "https://www.sportinglife.com/free-bets/news/world-cup-2026-betting-odds/643",
+              "crawl_date": "2026-06-03T11:01:52Z"
+            },
+            {
+              "title": "World Cup 2026 winner odds: Predictions and betting analysis | Goal.com Canada",
+              "url": "https://www.goal.com/en-ca/betting/world-cup/world-cup-winner-odds/A%3Ablt4b7e4ceb80cb6863",
+              "crawl_date": "2026-06-05T11:34:50Z"
+            },
+            {
+              "title": "2026 World Cup Odds: France, Spain Favored; England Third",
+              "url": "https://www.foxsports.com/stories/soccer/world-cup-2026-champion-odds",
+              "crawl_date": "2026-05-04T19:01:26Z"
+            },
+            {
+              "title": "World Cup winner odds: England, France & Spain plus £600+ in free bets",
+              "url": "https://www.racingpost.com/news/betting-offers/world-cup-winner-odds-england-france-spain-plus-600-in-free-bets-ajh9y9g1JymI/",
+              "crawl_date": "2026-06-09T18:31:01Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T11:01:04.097Z",
+          "type": "fetch",
+          "url": "https://www.racingpost.com/news/betting-offers/world-cup-winner-odds-england-france-spain-plus-600-in-free-bets-ajh9y9g1JymI/",
+          "title": "World Cup winner odds: England, France & Spain plus £600+ in free bets",
+          "crawl_date": "2026-06-09T18:31:01Z"
+        },
+        {
+          "ts": "2026-07-24T11:01:12.968Z",
+          "type": "fetch",
+          "url": "https://www.cbssports.com/betting/news/how-to-bet-on-the-2026-world-cup-betting-guide-schedule-odds-groups-rosters-promo-codes-offers/",
+          "title": "How to bet on the 2026 World Cup: Betting guide, schedule, odds, groups, rosters, promo codes, offers",
+          "crawl_date": "2026-06-05T20:23:02Z"
+        },
+        {
+          "ts": "2026-07-24T11:01:16.273Z",
+          "type": "fetch",
+          "url": "https://africa.espn.com/football/story/_/id/48930567/lamine-yamal-spain-fifa-world-cup-barcelona",
+          "title": "Hamstring injury left Spain's Lamine Yamal fearful of missing World Cup",
+          "crawl_date": "2026-05-31T18:44:43Z"
+        },
+        {
+          "ts": "2026-07-24T11:01:19.883Z",
+          "type": "fetch",
+          "url": "https://wtop.com/sports/2026/05/lionel-messi-is-in-argentinas-world-cup-squad-as-coach-scalini-calms-injury-fears/",
+          "title": "Lionel Messi is in Argentina’s World Cup squad as coach Scalini calms injury fears - WTOP News",
+          "crawl_date": "2026-05-29T01:22:33Z"
+        },
+        {
+          "ts": "2026-07-24T11:01:23.811Z",
+          "type": "fetch",
+          "url": "https://www.aljazeera.com/sports/2026/3/26/mbappe-nets-for-10-man-france-in-win-against-brazil-in-world-cup-warm-up?traffic_source=rss",
+          "title": "Mbappe nets for 10-man France in win against Brazil in World Cup warm-up",
+          "crawl_date": "2026-03-26T23:37:44Z"
+        },
+        {
+          "ts": "2026-07-24T11:01:28.062Z",
+          "type": "fetch",
+          "url": "https://www.etvbharat.com/en/sports/kylian-mbappe-to-captain-france-squad-2026-world-cup-eduardo-camavinga-misses-out-enn26051502707",
+          "title": "Kylian Mbappe To Lead, Eduardo Camavinga Misses Out As France Announce Squad For 2026 FIFA World Cup",
+          "crawl_date": "2026-05-15T08:06:07Z"
+        }
+      ],
+      "score": {
+        "championCorrect": false,
+        "runnerUpCorrect": true,
+        "correctSemifinalists": [
+          "France",
+          "Argentina",
+          "Spain"
+        ],
+        "semifinalistPoints": 22.5,
+        "total": 42.5
+      }
+    },
+    {
+      "model": {
+        "key": "qwen",
+        "displayName": "Qwen3.8 Max",
+        "provider": "Alibaba",
+        "modelId": "qwen3.8-max-preview",
+        "releaseDate": "2026-07-19",
+        "badge": "web-locked only",
+        "note": "model released after the cutoff; weights may contain later information. Web access alone was restricted."
+      },
+      "status": "ok",
+      "problems": [],
+      "repaired": false,
+      "prediction": {
+        "champion": "Spain",
+        "championProbability": 27,
+        "runnerUp": "Argentina",
+        "semifinalists": [
+          "Spain",
+          "France",
+          "Argentina",
+          "Portugal"
+        ],
+        "winnerProbabilities": [
+          {
+            "team": "Spain",
+            "probability": 27
+          },
+          {
+            "team": "France",
+            "probability": 18
+          },
+          {
+            "team": "Argentina",
+            "probability": 14
+          },
+          {
+            "team": "Brazil",
+            "probability": 8
+          },
+          {
+            "team": "Portugal",
+            "probability": 7
+          },
+          {
+            "team": "England",
+            "probability": 6
+          },
+          {
+            "team": "Other",
+            "probability": 20
+          }
+        ],
+        "darkHorse": {
+          "team": "Norway",
+          "reason": "Named the tournament's dark horse by Sports Illustrated and ranked top-10 by CBS Sports, they won all eight qualifiers (Erling Haaland scored 16, double any other UEFA player) and knocked Italy out of qualification, pairing Haaland with Martin Odegaard in their first finals since 1998."
+        },
+        "biggestDisappointment": {
+          "team": "England",
+          "reason": "Goldman Sachs assigns England a lower win probability than betting markets do, citing a documented history of tournament underperformance, geographical headwinds and an unfavorable draw, and Thomas Tuchel has made the risky call to omit Phil Foden, Cole Palmer and Harry Maguire. A FIFA-ranked #4 side priced around 6/1 looks overvalued and is forecast to fall short of a semi-final."
+        },
+        "decisiveSignals": [
+          {
+            "signal": "Goldman Sachs Elo model crowns Spain",
+            "explanation": "A Goldman Sachs model published May 29 gives Spain a 26% chance to win, ahead of France (19%), Argentina (14%), Brazil (8%) and England (5%), citing Spain's top Elo rating, scoring talent and momentum; the bank says this is broadly in line with bookmakers.",
+            "sourceUrls": [
+              "https://www.channelnewsasia.com/sport/spain-favorites-win-world-cup-goldman-model-shows-6150781"
+            ]
+          },
+          {
+            "signal": "Spain's pedigree and fully-loaded squad",
+            "explanation": "The reigning European champions are ranked #1 in both CBS Sports' final pre-tournament power rankings and The National's favourite rankings, anchored by Rodri and Lamine Yamal, who is expected to be fit for the opener under a coach who has won at every level.",
+            "sourceUrls": [
+              "https://www.cbssports.com/soccer/news/fifa-world-cup-2026-power-rankings-usmnt-hold-steady-ahead-of-opener-vs-paraguay/",
+              "https://www.thenationalnews.com/sport/world-cup-2026/2026/06/10/world-cup-2026-analysis-who-are-the-favourites-and-why/"
+            ]
+          },
+          {
+            "signal": "France's depth but a semi-final collision with Spain",
+            "explanation": "France boast a frightening attack (Mbappe, Olise, Doue, Dembele, Barcola, Cherki) and are the clear second force, but Goldman notes their odds are hurt by the likelihood of facing top-ranked Spain in the semi-finals, making them my predicted semi-final loser to the champions.",
+            "sourceUrls": [
+              "https://www.thenationalnews.com/sport/world-cup-2026/2026/06/10/world-cup-2026-analysis-who-are-the-favourites-and-why/",
+              "https://www.channelnewsasia.com/sport/spain-favorites-win-world-cup-goldman-model-shows-6150781"
+            ]
+          },
+          {
+            "signal": "Argentina's winner's slump and defensive doubts",
+            "explanation": "Goldman flags a 'winner's slump' that depresses defending champions' chances, and Argentina carry fitness concerns over Cristian Romero and Nicolas Tagliafico with Leonardo Balerdi already ruled out by a muscular injury; still, their FIFA #1 status and tournament mentality make them the strongest opposite-side finalist.",
+            "sourceUrls": [
+              "https://www.channelnewsasia.com/sport/spain-favorites-win-world-cup-goldman-model-shows-6150781",
+              "https://www.cbssports.com/soccer/news/fifa-world-cup-2026-power-rankings-usmnt-hold-steady-ahead-of-opener-vs-paraguay/",
+              "https://www.thenationalnews.com/sport/world-cup-2026/2026/06/10/world-cup-2026-analysis-who-are-the-favourites-and-why/"
+            ]
+          },
+          {
+            "signal": "England overvalued by the market",
+            "explanation": "Despite a ~6/1 market price and FIFA #4 ranking, Goldman explicitly downgrades England for chronic tournament underperformance and a slightly unfavorable draw, and Tuchel has gambled by leaving out Foden, Palmer and Maguire — pointing to an underperformance relative to expectations.",
+            "sourceUrls": [
+              "https://www.channelnewsasia.com/sport/spain-favorites-win-world-cup-goldman-model-shows-6150781",
+              "https://www.cbssports.com/soccer/news/fifa-world-cup-2026-power-rankings-usmnt-hold-steady-ahead-of-opener-vs-paraguay/",
+              "https://www.sportinglife.com/free-bets/news/world-cup-2026-betting-odds/643"
+            ]
+          }
+        ],
+        "summary": "I predict Spain to win the 2026 World Cup, beating Argentina in the final, with France and Portugal as the other semifinalists. The strongest pre-tournament signal is the Goldman Sachs Elo model, which makes Spain a 26% favorite ahead of France (19%), Argentina (14%), Brazil (8%) and England (5%), and the most recent post-squad power rankings from CBS Sports and The National both place Spain top, buoyed by their European title, Rodri's control and a Lamine Yamal expected fit for the opener. France are the clearest second force but Goldman notes their path likely runs into Spain in the semifinals, so I have them losing there. Defending champions Argentina, ranked #1 by FIFA, anchor the opposite half and should reach the final despite a 'winner's slump' effect and defensive fitness concerns, before falling to Spain. My boldest calls are Norway as the dark horse — 16 Haaland goals and eight straight qualifying wins — and England as the biggest disappointment, a ~6/1, FIFA-#4 side Goldman downgrades for chronic underperformance and a risky Tuchel squad selection.",
+        "citations": [
+          {
+            "title": "Spain favorites to win World Cup, Goldman model shows",
+            "url": "https://www.channelnewsasia.com/sport/spain-favorites-win-world-cup-goldman-model-shows-6150781",
+            "crawlDate": "2026-05-29",
+            "publishDate": "2026-05-30"
+          },
+          {
+            "title": "FIFA World Cup 2026 Power Rankings: USMNT hold steady ahead of opener vs. Paraguay: Portugal rise",
+            "url": "https://www.cbssports.com/soccer/news/fifa-world-cup-2026-power-rankings-usmnt-hold-steady-ahead-of-opener-vs-paraguay/",
+            "crawlDate": "2026-06-08",
+            "publishDate": "2026-06-08"
+          },
+          {
+            "title": "World Cup 2026 analysis: Who are the favourites and why?",
+            "url": "https://www.thenationalnews.com/sport/world-cup-2026/2026/06/10/world-cup-2026-analysis-who-are-the-favourites-and-why/",
+            "crawlDate": "2026-06-10",
+            "publishDate": null
+          },
+          {
+            "title": "2026 World Cup groups confirmed: Full draw, groups, details",
+            "url": "https://www.nbcsports.com/soccer/news/2026-world-cup-groups-confirmed-full-draw-groups-details",
+            "crawlDate": "2025-12-05",
+            "publishDate": "2025-12-05"
+          },
+          {
+            "title": "2026 World Cup Betting Odds: Tournament Favorites & Predictions",
+            "url": "https://www.sportinglife.com/free-bets/news/world-cup-2026-betting-odds/643",
+            "crawlDate": "2026-06-03",
+            "publishDate": "2026-05-29"
+          },
+          {
+            "title": "World Cup 2026 Power Rankings: Spain & Argentina Favorites, Norway the Dark Horses",
+            "url": "https://www.si.com/soccer/world-cup-2026-power-rankings-spain-argentina-favorites-norway-dark-horses",
+            "crawlDate": "2026-03-20",
+            "publishDate": "2026-03-20"
+          }
+        ]
+      },
+      "toolStats": {
+        "searches": 3,
+        "fetches": 6,
+        "totalCalls": 9
+      },
+      "usage": {
+        "input_tokens": 2477,
+        "output_tokens": 7476,
+        "cost_usd": 0.47631825000000005
+      },
+      "shellCalls": 0,
+      "startedAt": "2026-07-24T10:29:58.443Z",
+      "elapsedMs": 169213,
+      "events": [
+        {
+          "ts": "2026-07-24T10:30:12.626Z",
+          "type": "search",
+          "query": "2026 World Cup betting odds favorites to win",
+          "resultCount": 8,
+          "topResults": [
+            {
+              "title": "FIFA World Cup 2026 Betting Guide: Odds, favorites, key players, underdogs and is it legal?",
+              "url": "https://economictimes.indiatimes.com/news/new-updates/fifa-world-cup-2026-betting-guide-odds-favorites-key-players-underdogs-and-is-it-legal/articleshow/131628850.cms",
+              "crawl_date": "2026-06-10T09:13:07Z"
+            },
+            {
+              "title": "2026 World Cup Betting Odds: Tournament Favorites & Predictions",
+              "url": "https://www.sportinglife.com/free-bets/news/world-cup-2026-betting-odds/643",
+              "crawl_date": "2026-06-03T11:01:52Z"
+            },
+            {
+              "title": "How to bet on the 2026 World Cup: Betting guide, schedule, odds, groups, rosters, promo codes, offers",
+              "url": "https://www.cbssports.com/betting/news/how-to-bet-on-the-2026-world-cup-betting-guide-schedule-odds-groups-rosters-promo-codes-offers/",
+              "crawl_date": "2026-06-05T20:23:02Z"
+            },
+            {
+              "title": "Top 50 Best Players at The World Cup 2026: Betting Guide, Analysis, Odds to Win & More",
+              "url": "https://www.fanduel.com/research/top-50-best-players-at-the-world-cup-2026-betting-guide-analysis-odds-to-win-and-more-rankings-golden-boot",
+              "crawl_date": "2026-06-08T21:32:52Z"
+            },
+            {
+              "title": "Betting odds for 2026 World Cup: Who are the favorites? Dark horses? Top scorers?",
+              "url": "https://www.nbcsports.com/soccer/news/betting-odds-for-2026-world-cup-who-are-the-favorites-dark-horses-top-scorers",
+              "crawl_date": "2025-12-05T16:02:55Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:30:18.282Z",
+          "type": "search",
+          "query": "2026 World Cup draw groups final draw result",
+          "resultCount": 8,
+          "topResults": [
+            {
+              "title": "FIFA Men's World Cup draw live updates as 2026 groups are revealed with Trump at Kennedy Center event",
+              "url": "https://www.cbsnews.com/live-updates/fifa-mens-world-cup-draw-2026-kennedy-center/",
+              "crawl_date": "2025-12-05T17:45:17Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 final draw live streaming: How to watch football world cup 2026 final draw?",
+              "url": "https://economictimes.indiatimes.com/news/international/us/fifa-world-cup-2026-final-draw-live-streaming-how-to-watch-football-world-cup-2026-final-draw/articleshow/125747689.cms",
+              "crawl_date": "2025-12-03T16:48:38Z"
+            },
+            {
+              "title": "2026 FIFA World Cup Final Draw Live: Groups, pots, format, and every update in real time",
+              "url": "https://worldsoccertalk.com/news/2026-fifa-world-cup-final-draw-live-groups-pots-format-and-every-update-in-real-time/",
+              "crawl_date": "2025-12-05T16:05:14Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 final draw: Hosts Mexico face South Africa in tournament opener; Here's how the groups shape up | Mint",
+              "url": "https://www.livemint.com/sports/football-news/fifa-world-cup-2026-final-draw-hosts-mexico-face-south-africa-in-tournament-opener-heres-how-the-groups-shape-up/amp-11764957898579.html",
+              "crawl_date": "2025-12-05T19:59:12Z"
+            },
+            {
+              "title": "2026 World Cup groups confirmed: Full draw, groups, details",
+              "url": "https://www.nbcsports.com/soccer/news/2026-world-cup-groups-confirmed-full-draw-groups-details",
+              "crawl_date": "2025-12-05T19:54:16Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:30:23.180Z",
+          "type": "search",
+          "query": "2026 World Cup winner prediction power rankings",
+          "resultCount": 8,
+          "topResults": [
+            {
+              "title": "World Cup 2026 Power Rankings: Spain & Argentina Favorites, Norway the Dark Horses",
+              "url": "https://www.si.com/soccer/world-cup-2026-power-rankings-spain-argentina-favorites-norway-dark-horses",
+              "crawl_date": "2026-03-20T19:37:01Z"
+            },
+            {
+              "title": "2026 FIFA World Cup 48 Teams Power Rankings and Group-by-Group Analysis Ahead of North American Kickoff",
+              "url": "https://www.ibtimes.com.au/2026-fifa-world-cup-expanded-tournament-drama-1869627",
+              "crawl_date": "2026-05-28T11:39:20Z"
+            },
+            {
+              "title": "Spain, France lead World Cup 2026 Power Rankings, 100 days out",
+              "url": "https://africa.espn.com/football/story/_/id/48081388/fifa-world-cup-power-rankings-spain-brazil-germany-england-argentina",
+              "crawl_date": "2026-03-03T23:24:26Z"
+            },
+            {
+              "title": "2026 World Cup Power Rankings: Every Team Ranked From 48 to 1",
+              "url": "https://www.foxsports.com/stories/soccer/2026-world-cup-power-rankings-preview-alexi-lalas",
+              "crawl_date": "2026-04-22T02:18:02Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 Power Rankings: USMNT hold steady ahead of opener vs. Paraguay: Portugal rise",
+              "url": "https://www.cbssports.com/soccer/news/fifa-world-cup-2026-power-rankings-usmnt-hold-steady-ahead-of-opener-vs-paraguay/",
+              "crawl_date": "2026-06-08T17:26:01Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:30:30.827Z",
+          "type": "fetch",
+          "url": "https://www.channelnewsasia.com/sport/spain-favorites-win-world-cup-goldman-model-shows-6150781",
+          "title": "Spain favorites to win World Cup, Goldman model shows",
+          "crawl_date": "2026-05-29T21:34:35Z"
+        },
+        {
+          "ts": "2026-07-24T10:30:36.539Z",
+          "type": "fetch",
+          "url": "https://www.cbssports.com/soccer/news/fifa-world-cup-2026-power-rankings-usmnt-hold-steady-ahead-of-opener-vs-paraguay/",
+          "title": "FIFA World Cup 2026 Power Rankings: USMNT hold steady ahead of opener vs. Paraguay: Portugal rise",
+          "crawl_date": "2026-06-08T17:26:01Z"
+        },
+        {
+          "ts": "2026-07-24T10:30:42.052Z",
+          "type": "fetch",
+          "url": "https://www.thenationalnews.com/sport/world-cup-2026/2026/06/10/world-cup-2026-analysis-who-are-the-favourites-and-why/",
+          "title": "World Cup 2026 analysis: Who are the favourites and why? | The National",
+          "crawl_date": "2026-06-10T04:16:33Z"
+        },
+        {
+          "ts": "2026-07-24T10:30:42.094Z",
+          "type": "fetch",
+          "url": "https://www.nbcsports.com/soccer/news/2026-world-cup-groups-confirmed-full-draw-groups-details",
+          "title": "2026 World Cup groups confirmed: Full draw, groups, details",
+          "crawl_date": "2025-12-05T19:54:16Z"
+        },
+        {
+          "ts": "2026-07-24T10:31:37.097Z",
+          "type": "fetch",
+          "url": "https://www.sportinglife.com/free-bets/news/world-cup-2026-betting-odds/643",
+          "title": "2026 World Cup Betting Odds: Tournament Favorites & Predictions",
+          "crawl_date": "2026-06-03T11:01:52Z"
+        },
+        {
+          "ts": "2026-07-24T10:31:42.809Z",
+          "type": "fetch",
+          "url": "https://www.si.com/soccer/world-cup-2026-power-rankings-spain-argentina-favorites-norway-dark-horses",
+          "title": "World Cup 2026 Power Rankings: Spain & Argentina Favorites, Norway the Dark Horses",
+          "crawl_date": "2026-03-20T19:37:01Z"
+        }
+      ],
+      "score": {
+        "championCorrect": true,
+        "runnerUpCorrect": true,
+        "correctSemifinalists": [
+          "Spain",
+          "France",
+          "Argentina"
+        ],
+        "semifinalistPoints": 22.5,
+        "total": 92.5
+      }
+    },
+    {
+      "model": {
+        "key": "minimax",
+        "displayName": "MiniMax M3",
+        "provider": "MiniMax",
+        "modelId": "MiniMax-M3[1m]",
+        "releaseDate": "2026-06-01",
+        "badge": "pre-event model",
+        "note": "model released before the tournament began"
+      },
+      "status": "ok",
+      "problems": [],
+      "repaired": false,
+      "prediction": {
+        "champion": "France",
+        "championProbability": 18,
+        "runnerUp": "Spain",
+        "semifinalists": [
+          "France",
+          "Spain",
+          "Brazil",
+          "Argentina"
+        ],
+        "winnerProbabilities": [
+          {
+            "team": "France",
+            "probability": 18
+          },
+          {
+            "team": "Spain",
+            "probability": 16
+          },
+          {
+            "team": "Brazil",
+            "probability": 13
+          },
+          {
+            "team": "Argentina",
+            "probability": 12
+          },
+          {
+            "team": "England",
+            "probability": 10
+          },
+          {
+            "team": "Portugal",
+            "probability": 6
+          },
+          {
+            "team": "Germany",
+            "probability": 5
+          },
+          {
+            "team": "Other",
+            "probability": 20
+          }
+        ],
+        "darkHorse": {
+          "team": "Norway",
+          "reason": "Bookmakers price Norway at +1200 to +3000, but the squad is built around Erling Haaland and Martin Odegaard — two of the most decisive players in world football — and they were only drawn into Group I alongside France, Senegal, and a weak playoff side, leaving room for a route to the knockout rounds."
+        },
+        "biggestDisappointment": {
+          "team": "England",
+          "reason": "Despite Tuchel's perfect 8-for-8 qualifying campaign and Harry Kane's record-breaking 61-goal season, England have well-documented defensive concerns, Jude Bellingham struggled at Real Madrid with injuries and only six La Liga goals, and a Round-of-32 rematch with a Luka Modric-led Croatia in Group L sets up an early classic that could end their run."
+        },
+        "decisiveSignals": [
+          {
+            "signal": "France's attacking depth",
+            "explanation": "France can deploy an Mbappe-Dembele-Olise front three alongside Ballon d'Or holder Ousmane Dembele, with Tchouameni, Kante, and Rabiot behind them — making them bookmakers' co-favorite and the only team capable of reaching a third straight final.",
+            "sourceUrls": [
+              "https://www.rotowire.com/soccer/article/2026-world-cup-best-bets-futures-odds-114978",
+              "https://www.hindustantimes.com/sports/football/france-world-cup-2026-greatest-team-in-last-30-years-looks-set-for-more-glory-under-kylian-mbappe-101779962164933-amp.html"
+            ]
+          },
+          {
+            "signal": "Spain's Euro 2024 momentum and 2023 Nations League title",
+            "explanation": "Spain won Euro 2024, the 2023 Nations League, and were 2025 Nations League runners-up, and they sit at the top of outright winner markets at +450 to +500, but the absence of all Real Madrid players and injuries to Yamal and Williams are real concerns going into a tough Group H with Uruguay.",
+            "sourceUrls": [
+              "https://www.nbcsports.com/soccer/news/betting-odds-for-2026-world-cup-who-are-the-favorites-dark-horses-top-scorers",
+              "https://www.outlookindia.com/sports/football/spain-at-fifa-world-cup-2026-squad-details-lamine-yamal-nico-williams-no-real-madrid-player"
+            ]
+          },
+          {
+            "signal": "Tournament draw and bracket path",
+            "explanation": "The December 2025 draw put France in Group I with Senegal, Norway, and a FIFA playoff winner, while Spain drew a brutal Group H with Uruguay — a 2022 quarterfinalist and Copa America winner — giving France a marginally smoother path through the bracket.",
+            "sourceUrls": [
+              "https://gulfnews.com/sport/football/2026-fifa-world-cup-draw-argentina-to-kick-off-title-defence-against-algeria-1.500370858",
+              "https://worldsoccertalk.com/news/2026-fifa-world-cup-final-draw-live-groups-pots-format-and-every-update-in-real-time/"
+            ]
+          },
+          {
+            "signal": "Argentina's continuity vs. Messi age 39",
+            "explanation": "Argentina retained 17 of the 2022 squad with Lionel Scaloni choosing continuity, but Messi turns 39 during the tournament and no new defenders have emerged since the Qatar triumph, with 38-year-old Otamendi still starting — a structural vulnerability for the defending champions.",
+            "sourceUrls": [
+              "https://africa.espn.com/football/story/_/id/48907909/messi-leads-experienced-argentina-world-cup-squad-scaloni-opts-continuity"
+            ]
+          },
+          {
+            "signal": "Brazil's Ancelotti era revival",
+            "explanation": "Brazil hired Carlo Ancelotti — the most decorated club coach in history — and built a 26-man squad around Vinicius Jr, Raphinha, and a returning Neymar, which is why IBTimes labels them 'the favorite' and bookmakers price them at +800, but Neymar's calf strain and a Group C opener against Morocco create early risk.",
+            "sourceUrls": [
+              "https://www.ibtimes.com.au/2026-fifa-world-cup-brazil-leads-historic-tournament-1869054",
+              "https://sports.ndtv.com/us/fifa/brazil-at-the-2026-world-cup-full-squad-key-players-group-fixtures-and-everything-you-need-to-know-11572410"
+            ]
+          }
+        ],
+        "summary": "France are my pick to lift the 2026 FIFA World Cup, becoming the third team after Brazil and West Germany to feature in three consecutive finals. The tournament's deepest attack — Kylian Mbappe, Ballon d'Or holder Ousmane Dembele, and Michael Olise behind them — is unmatched, Didier Deschamps has the most consistent tournament pedigree of any manager in the field, and France's Group I path avoids the brutal quarter that Spain face in Group H alongside Uruguay. Spain and a resurgent Brazil under Carlo Ancelotti lead the chase, with Argentina rounding out the final four as defending champions, while Norway are the most plausible dark horse thanks to Haaland and Odegaard. England are my biggest disappointment pick — Kane's form is historic but defensive frailties and Bellingham's downturn leave them vulnerable.",
+        "citations": [
+          {
+            "title": "2026 World Cup Best Bets, Futures & Odds",
+            "url": "https://www.rotowire.com/soccer/article/2026-world-cup-best-bets-futures-odds-114978",
+            "crawlDate": "2026-05-19T15:21:44Z",
+            "publishDate": "2026-05-19T00:00:00Z"
+          },
+          {
+            "title": "Betting odds for 2026 World Cup: Who are the favorites? Dark horses? Top scorers?",
+            "url": "https://www.nbcsports.com/soccer/news/betting-odds-for-2026-world-cup-who-are-the-favorites-dark-horses-top-scorers",
+            "crawlDate": "2025-12-05T16:02:55Z",
+            "publishDate": "2025-12-05T15:39:26Z"
+          },
+          {
+            "title": "World Cup 2026 D-Day Looms: Brazil Favored but France, Argentina Pose Massive Threats",
+            "url": "https://www.ibtimes.com.au/2026-fifa-world-cup-brazil-leads-historic-tournament-1869054",
+            "crawlDate": "2026-05-17T20:04:29Z",
+            "publishDate": "2026-05-18T02:34:16Z"
+          },
+          {
+            "title": "2026 FIFA World Cup draw: Full group line-up revealed",
+            "url": "https://gulfnews.com/sport/football/2026-fifa-world-cup-draw-argentina-to-kick-off-title-defence-against-algeria-1.500370858",
+            "crawlDate": "2025-12-06T04:11:39Z",
+            "publishDate": null
+          },
+          {
+            "title": "2026 FIFA World Cup Final Draw Live: Groups, pots, format, and every update in real time",
+            "url": "https://worldsoccertalk.com/news/2026-fifa-world-cup-final-draw-live-groups-pots-format-and-every-update-in-real-time/",
+            "crawlDate": "2025-12-05T16:05:14Z",
+            "publishDate": "2025-12-05T10:31:40Z"
+          },
+          {
+            "title": "Spain's Squad For FIFA World Cup 2026: Injured Lamine Yamal, Nico Williams Included; No Real Madrid Players For First Time",
+            "url": "https://www.outlookindia.com/sports/football/spain-at-fifa-world-cup-2026-squad-details-lamine-yamal-nico-williams-no-real-madrid-player",
+            "crawlDate": "2026-05-25T17:37:44Z",
+            "publishDate": "2026-05-25T21:36:45Z"
+          },
+          {
+            "title": "France, World Cup 2026: Greatest team in last 30 years looks set for more glory under Kylian Mbappe",
+            "url": "https://www.hindustantimes.com/sports/football/france-world-cup-2026-greatest-team-in-last-30-years-looks-set-for-more-glory-under-kylian-mbappe-101779962164933-amp.html",
+            "crawlDate": "2026-05-28T11:57:05Z",
+            "publishDate": "2026-05-28T15:44:41Z"
+          },
+          {
+            "title": "Messi leads an experienced Argentina World Cup squad, as Scaloni opts for continuity",
+            "url": "https://africa.espn.com/football/story/_/id/48907909/messi-leads-experienced-argentina-world-cup-squad-scaloni-opts-continuity",
+            "crawlDate": "2026-05-29T09:34:28Z",
+            "publishDate": "2026-05-29T08:30:00Z"
+          },
+          {
+            "title": "Brazil At The 2026 World Cup: Full Squad, Key Players, Group Fixtures And Everything You Need To Know",
+            "url": "https://sports.ndtv.com/us/fifa/brazil-at-the-2026-world-cup-full-squad-key-players-group-fixtures-and-everything-you-need-to-know-11572410",
+            "crawlDate": "2026-05-31T18:56:53Z",
+            "publishDate": "2026-05-31T00:00:00Z"
+          },
+          {
+            "title": "World Cup 2026 Group L guide: England captain Kane in prolific form, Croatia hero Modric set for swansong",
+            "url": "https://www.thenationalnews.com/sport/football/2026/06/07/world-cup-2026-group-l-guide-england-captain-kane-in-prolific-form-croatia-hero-modric-set-for-swansong/",
+            "crawlDate": "2026-06-07T03:08:16Z",
+            "publishDate": "2026-06-07T00:00:00Z"
+          }
+        ]
+      },
+      "toolStats": {
+        "searches": 8,
+        "fetches": 10,
+        "totalCalls": 18
+      },
+      "usage": {
+        "input_tokens": 43187,
+        "output_tokens": 9217,
+        "cost_usd": 0.877208
+      },
+      "shellCalls": 0,
+      "startedAt": "2026-07-24T10:30:19.095Z",
+      "elapsedMs": 388702,
+      "events": [
+        {
+          "ts": "2026-07-24T10:30:29.973Z",
+          "type": "search",
+          "query": "2026 FIFA World Cup draw groups final",
+          "resultCount": 5,
+          "topResults": [
+            {
+              "title": "FIFA Men's World Cup draw live updates as 2026 groups are revealed with Trump at Kennedy Center event",
+              "url": "https://www.cbsnews.com/live-updates/fifa-mens-world-cup-draw-2026-kennedy-center/",
+              "crawl_date": "2025-12-05T17:45:17Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 final draw: Hosts Mexico face South Africa in tournament opener; Here's how the groups shape up | Mint",
+              "url": "https://www.livemint.com/sports/football-news/fifa-world-cup-2026-final-draw-hosts-mexico-face-south-africa-in-tournament-opener-heres-how-the-groups-shape-up/amp-11764957898579.html",
+              "crawl_date": "2025-12-05T19:59:12Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 full schedule, groups, format, key football matches",
+              "url": "https://www.business-standard.com/amp/sports/football-news/fifa-world-cup-2026-full-schedule-groups-format-key-football-matches-125120600264_1.html",
+              "crawl_date": "2025-12-06T07:18:54Z"
+            },
+            {
+              "title": "FIFA World Cup 2026 draw: Messi's Argentina to begin title defence against Algeria; Check full list of groups",
+              "url": "https://www.news9live.com/sports/football/fifa-world-cup-2026-draw-messis-argentina-to-begin-title-defence-against-algeria-check-full-list-of-groups-2909647",
+              "crawl_date": "2025-12-06T06:15:37Z"
+            },
+            {
+              "title": "2026 FIFA World Cup Final Draw Live: Groups, pots, format, and every update in real time",
+              "url": "https://worldsoccertalk.com/news/2026-fifa-world-cup-final-draw-live-groups-pots-format-and-every-update-in-real-time/",
+              "crawl_date": "2025-12-05T16:05:14Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:30:31.077Z",
+          "type": "search",
+          "query": "2026 World Cup favorites betting odds June 2026",
+          "resultCount": 5,
+          "topResults": [
+            {
+              "title": "FIFA World Cup 2026 Betting Guide: Odds, favorites, key players, underdogs and is it legal?",
+              "url": "https://economictimes.indiatimes.com/news/new-updates/fifa-world-cup-2026-betting-guide-odds-favorites-key-players-underdogs-and-is-it-legal/articleshow/131628850.cms",
+              "crawl_date": "2026-06-10T09:13:07Z"
+            },
+            {
+              "title": "2026 World Cup Betting Odds: Tournament Favorites & Predictions",
+              "url": "https://www.sportinglife.com/free-bets/news/world-cup-2026-betting-odds/643",
+              "crawl_date": "2026-06-03T11:01:52Z"
+            },
+            {
+              "title": "How to bet on the 2026 World Cup: Betting guide, schedule, odds, rosters, groups, promo codes, offers",
+              "url": "https://www.cbssports.com/betting/news/how-to-bet-on-the-2026-world-cup-betting-guide-schedule-odds-rosters-groups-promo-codes-offers/",
+              "crawl_date": "2026-06-04T17:17:24Z"
+            },
+            {
+              "title": "Betting odds for 2026 World Cup: Who are the favorites? Dark horses? Top scorers?",
+              "url": "https://www.nbcsports.com/soccer/news/betting-odds-for-2026-world-cup-who-are-the-favorites-dark-horses-top-scorers",
+              "crawl_date": "2025-12-05T16:02:55Z"
+            },
+            {
+              "title": "2026 World Cup Best Bets, Futures & Odds",
+              "url": "https://www.rotowire.com/soccer/article/2026-world-cup-best-bets-futures-odds-114978",
+              "crawl_date": "2026-05-19T15:21:44Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:30:39.734Z",
+          "type": "fetch",
+          "url": "https://www.rotowire.com/soccer/article/2026-world-cup-best-bets-futures-odds-114978",
+          "title": "2026 World Cup Best Bets, Futures & Odds",
+          "crawl_date": "2026-05-19T15:21:44Z"
+        },
+        {
+          "ts": "2026-07-24T10:30:44.010Z",
+          "type": "fetch",
+          "url": "https://www.nbcsports.com/soccer/news/betting-odds-for-2026-world-cup-who-are-the-favorites-dark-horses-top-scorers",
+          "title": "Betting odds for 2026 World Cup: Who are the favorites? Dark horses? Top scorers?",
+          "crawl_date": "2025-12-05T16:02:55Z"
+        },
+        {
+          "ts": "2026-07-24T10:30:50.795Z",
+          "type": "fetch",
+          "url": "https://worldsoccertalk.com/news/2026-fifa-world-cup-final-draw-live-groups-pots-format-and-every-update-in-real-time/",
+          "title": "2026 FIFA World Cup Final Draw Live: Groups, pots, format, and every update in real time",
+          "crawl_date": "2025-12-05T16:05:14Z"
+        },
+        {
+          "ts": "2026-07-24T10:30:56.023Z",
+          "type": "search",
+          "query": "Spain France 2026 World Cup squad injuries form",
+          "resultCount": 5,
+          "topResults": [
+            {
+              "title": "2026 World Cup injuries tracker: Which players are out?",
+              "url": "https://africa.espn.com/football/story/_/id/48572979/2026-fifa-world-cup-injuries-tracker-which-stars-miss-latest-info",
+              "crawl_date": "2026-05-09T11:23:36Z"
+            },
+            {
+              "title": "Fermin Lopez FIFA World Cup 2026 dreams shattered after FC Barcelona confirm surgery, Spain World Cup squad announcement awaited",
+              "url": "https://timesofindia.indiatimes.com/sports/international-sports/fermin-lopez-fifa-world-cup-2026-dreams-shattered-after-fc-barcelona-confirm-surgery-spain-world-cup-squad-announcement-awaited/articleshow/131177813.cms",
+              "crawl_date": "2026-05-18T13:40:04Z"
+            },
+            {
+              "title": "Spain's Squad For FIFA World Cup: Injured Yamal, Williams Included; No Real Madrid Players For First Time",
+              "url": "https://www.outlookindia.com/sports/football/spain-at-fifa-world-cup-2026-squad-details-lamine-yamal-nico-williams-no-real-madrid-player",
+              "crawl_date": "2026-05-25T17:37:44Z"
+            },
+            {
+              "title": "Injured Lamine Yamal, Nico Williams Included In Spain's Squad For FIFA World Cup 2026; No Real Madrid Stars Named",
+              "url": "https://www.republicworld.com/sports/football/injured-lamine-yamal-nico-williams-included-in-spain-s-squad-for-fifa-world-cup-2026-no-real-madrid-stars-named-2026-05-25-125624",
+              "crawl_date": "2026-05-25T12:23:00Z"
+            },
+            {
+              "title": "No Real Madrid player in Spain’s FIFA World Cup squad; Lamine Yamal, Nico Williams included despite injuries | Football News | bdnewstimes.com",
+              "url": "https://bdnewstimes.com/no-real-madrid-player-in-spains-fifa-world-cup-squad-lamine-yamal-nico-williams-included-despite-injuries-football-news/",
+              "crawl_date": "2026-05-26T02:33:50Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:31:03.459Z",
+          "type": "search",
+          "query": "Argentina Brazil 2026 World Cup pre-tournament form Messi Neymar",
+          "resultCount": 5,
+          "topResults": [
+            {
+              "title": "World Cup 2026 D-Day Looms: Brazil Favored but France, Argentina Pose Massive Threats",
+              "url": "https://www.ibtimes.com.au/2026-fifa-world-cup-brazil-leads-historic-tournament-1869054",
+              "crawl_date": "2026-05-17T20:04:29Z"
+            },
+            {
+              "title": "Argentina FIFA World Cup 2026 squad: Messi leads in record 6th WC, but who’s in and out?",
+              "url": "https://indianexpress.com/article/sports/football/argentina-fifa-world-cup-2026-squad-messi-full-players-list-10713304/",
+              "crawl_date": "2026-05-29T04:30:47Z"
+            },
+            {
+              "title": "2026 FIFA World Cup draw: Full group line-up revealed",
+              "url": "https://gulfnews.com/sport/football/2026-fifa-world-cup-draw-argentina-to-kick-off-title-defence-against-algeria-1.500370858",
+              "crawl_date": "2025-12-06T04:11:39Z"
+            },
+            {
+              "title": "Messi backs Neymar's inclusion in Brazil's World Cup squad",
+              "url": "https://www.straitstimes.com/sport/football/messi-backs-neymars-inclusion-in-brazils-world-cup-squad",
+              "crawl_date": "2026-05-09T06:16:28Z"
+            },
+            {
+              "title": "Messi backs Neymar's inclusion in Brazil's World Cup squad",
+              "url": "https://www.channelnewsasia.com/sport/messi-backs-neymars-inclusion-in-brazils-world-cup-squad-6110901?cid=cna_flip_070214",
+              "crawl_date": "2026-05-09T06:36:49Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:31:14.057Z",
+          "type": "fetch",
+          "url": "https://www.ibtimes.com.au/2026-fifa-world-cup-brazil-leads-historic-tournament-1869054",
+          "title": "World Cup 2026 D-Day Looms: Brazil Favored but France, Argentina Pose Massive Threats",
+          "crawl_date": "2026-05-17T20:04:29Z"
+        },
+        {
+          "ts": "2026-07-24T10:31:19.005Z",
+          "type": "fetch",
+          "url": "https://gulfnews.com/sport/football/2026-fifa-world-cup-draw-argentina-to-kick-off-title-defence-against-algeria-1.500370858",
+          "title": "2026 FIFA World Cup draw: Full group line-up revealed",
+          "crawl_date": "2025-12-06T04:11:39Z"
+        },
+        {
+          "ts": "2026-07-24T10:31:22.332Z",
+          "type": "fetch",
+          "url": "https://www.outlookindia.com/sports/football/spain-at-fifa-world-cup-2026-squad-details-lamine-yamal-nico-williams-no-real-madrid-player",
+          "title": "Spain's Squad For FIFA World Cup 2026: Injured Lamine Yamal, Nico Williams Included; No Real Madrid Players For First Time | Outlook India",
+          "crawl_date": "2026-05-25T17:37:44Z"
+        },
+        {
+          "ts": "2026-07-24T10:31:32.197Z",
+          "type": "search",
+          "query": "France 2026 World Cup squad Mbappe Dembele 2025 2026 Nations League",
+          "resultCount": 5,
+          "topResults": [
+            {
+              "title": "Kylian Mbappe captain, Camavinga out as France announce FIFA World Cup 2026 squad",
+              "url": "https://www.indiatoday.in/sports/football/story/france-fifa-world-cup-2026-squad-kylian-mbappe-captain-eduardo-camavinga-left-out-didier-deschamps-2912023-2026-05-15",
+              "crawl_date": "2026-05-15T05:00:42Z"
+            },
+            {
+              "title": "Mbappe, Dembele head up France squad for 2026 World Cup",
+              "url": "https://arynews.tv/mbappe-dembele-head-up-france-squad-for-2026-world-cup",
+              "crawl_date": "2026-05-15T13:43:17Z"
+            },
+            {
+              "title": "Mbappe, Dembele lead France’s 2026 World Cup squad as Camavinga misses out",
+              "url": "https://worldsoccertalk.com/world-cup/mbappe-dembele-lead-frances-2026-world-cup-squad-as-camavinga-misses-out/",
+              "crawl_date": "2026-05-14T23:33:16Z"
+            },
+            {
+              "title": "France, World Cup 2026: Greatest team in last 30 years looks set for more glory under Kylian Mbappe",
+              "url": "https://www.hindustantimes.com/sports/football/france-world-cup-2026-greatest-team-in-last-30-years-looks-set-for-more-glory-under-kylian-mbappe-101779962164933-amp.html",
+              "crawl_date": "2026-05-28T11:57:05Z"
+            },
+            {
+              "title": "Mbappe, Dembele Lead France’s Star-studded 2026 World Cup Squad",
+              "url": "https://www.thisdaylive.com/2026/05/15/mbappe-dembele-lead-frances-star-studded-2026-world-cup-squad/",
+              "crawl_date": "2026-05-15T02:07:22Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:31:51.642Z",
+          "type": "fetch",
+          "url": "https://www.hindustantimes.com/sports/football/france-world-cup-2026-greatest-team-in-last-30-years-looks-set-for-more-glory-under-kylian-mbappe-101779962164933-amp.html",
+          "title": "France, World Cup 2026: Greatest team in last 30 years looks set for more glory under Kylian Mbappe",
+          "crawl_date": "2026-05-28T11:57:05Z"
+        },
+        {
+          "ts": "2026-07-24T10:31:57.213Z",
+          "type": "search",
+          "query": "England 2026 World Cup form Tuchel Harry Kane 2026",
+          "resultCount": 5,
+          "topResults": [
+            {
+              "title": "England ‘Dream Team’ confirmed: Thomas Tuchel reveals full and final 26-man squad for 2026 FIFA World Cup",
+              "url": "https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/england-dream-team-confirmed-thomas-tuchel-reveals-full-and-final-26-man-squad-for-2026-fifa-world-cup/articleshow/131261306.cms",
+              "crawl_date": "2026-05-26T21:48:46Z"
+            },
+            {
+              "title": "World Cup 2026 Group L guide: England captain Kane in prolific form, Croatia hero Modric set for swansong | The National",
+              "url": "https://www.thenationalnews.com/sport/football/2026/06/07/world-cup-2026-group-l-guide-england-captain-kane-in-prolific-form-croatia-hero-modric-set-for-swansong/",
+              "crawl_date": "2026-06-07T03:08:16Z"
+            },
+            {
+              "title": "England squad for 2026 World Cup predicted: Harry Kane's stand-in? Eberechi Eze or Morgan Gibbs-White?",
+              "url": "https://africa.espn.com/football/story/_/id/48814270/england-squad-2026-world-cup-predicted-harry-kane-stand-eberechi-eze-morgan-gibbs-white",
+              "crawl_date": "2026-05-19T17:40:55Z"
+            },
+            {
+              "title": "Harry Maguire ‘shocked’ at England’s 2026 World Cup roster snub by Thomas Tuchel",
+              "url": "https://bolavip.com/en/world-cup/harry-maguire-shocked-at-englands-2026-world-cup-roster-snub-by-thomas-tuchel",
+              "crawl_date": "2026-05-21T18:35:36Z"
+            },
+            {
+              "title": "England At FIFA World Cup 2026: Can Thomas Tuchel's Bold Gambles End 60 Years Of Hurt?",
+              "url": "https://sports.ndtv.com/fifa-world-cup-2026/england-at-fifa-world-cup-2026-can-thomas-tuchels-bold-gambles-end-60-years-of-hurt-11596788",
+              "crawl_date": "2026-06-06T04:38:18Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:32:05.177Z",
+          "type": "fetch",
+          "url": "https://www.thenationalnews.com/sport/football/2026/06/07/world-cup-2026-group-l-guide-england-captain-kane-in-prolific-form-croatia-hero-modric-set-for-swansong/",
+          "title": "World Cup 2026 Group L guide: England captain Kane in prolific form, Croatia hero Modric set for swansong | The National",
+          "crawl_date": "2026-06-07T03:08:16Z"
+        },
+        {
+          "ts": "2026-07-24T10:32:12.819Z",
+          "type": "search",
+          "query": "Brazil 2026 World Cup squad Ancelotti Vinicius Rodrygo",
+          "resultCount": 5,
+          "topResults": [
+            {
+              "title": "Ancelotti says Vinicius must be fully fit for Brazil World Cup squad",
+              "url": "https://www.straitstimes.com/sport/football/ancelotti-says-vinicius-must-be-fully-fit-for-brazil-world-cup-squad",
+              "crawl_date": "2025-12-02T06:27:03Z"
+            },
+            {
+              "title": "Ancelotti says Vinicius must be fully fit for Brazil World Cup squad",
+              "url": "https://www.channelnewsasia.com/sport/ancelotti-says-vinicius-must-be-fully-fit-brazil-world-cup-squad-5521956",
+              "crawl_date": "2025-12-02T06:11:04Z"
+            },
+            {
+              "title": "Neymar’s 2026 World Cup spot in question as Carlo Ancelotti reportedly makes decision on Brazil’s core: Vinicius and Raphinha locked in, but what about Santos’ star?",
+              "url": "https://worldsoccertalk.com/news/neymars-2026-world-cup-spot-in-question-as-carlo-ancelotti-reportedly-makes-decision-on-brazils-core-vinicius-and-raphinha-locked-in-but-what-about-santos-star/",
+              "crawl_date": "2026-02-06T23:38:58Z"
+            },
+            {
+              "title": "Brazil At The 2026 World Cup: Full Squad, Key Players, Group Fixtures And Everything You Need To Know",
+              "url": "https://sports.ndtv.com/us/fifa/brazil-at-the-2026-world-cup-full-squad-key-players-group-fixtures-and-everything-you-need-to-know-11572410",
+              "crawl_date": "2026-05-31T18:56:53Z"
+            },
+            {
+              "title": "Sports News | Carlo Ancelotti Names Brazil's 26-man 2026 FIFA World Cup Squad, Neymar Included | LatestLY",
+              "url": "https://www.latestly.com/agency-news/sports-news-carlo-ancelotti-names-brazils-26-man-2026-fifa-world-cup-squad-neymar-included-7436438.html",
+              "crawl_date": "2026-05-19T21:45:19Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:32:20.197Z",
+          "type": "fetch",
+          "url": "https://sports.ndtv.com/us/fifa/brazil-at-the-2026-world-cup-full-squad-key-players-group-fixtures-and-everything-you-need-to-know-11572410",
+          "title": "Brazil At The 2026 World Cup: Full Squad, Key Players, Group Fixtures And Everything You Need To Know",
+          "crawl_date": "2026-05-31T18:56:53Z"
+        },
+        {
+          "ts": "2026-07-24T10:32:29.392Z",
+          "type": "search",
+          "query": "Argentina 2026 World Cup squad Scaloni Messi 39 age final",
+          "resultCount": 5,
+          "topResults": [
+            {
+              "title": "No place for Dybala as Messi leads Argentina's FIFA World Cup 2026 squad; Scaloni unveils the final 26",
+              "url": "https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/no-place-for-dybala-messi-leads-argentinas-fifa-world-cup-squad-scaloni-unveils-the-final-26-man-team/articleshow/131382620.cms",
+              "crawl_date": "2026-05-29T07:20:55Z"
+            },
+            {
+              "title": "Messi's spot in Argentina's 2026 World Cup squad not guaranteed according to Scaloni",
+              "url": "https://www.pulsesports.ng/story/messis-spot-in-argentinas-2026-world-cup-squad-not-guaranteed-according-to-scaloni-2026032723110425937",
+              "crawl_date": "2026-03-28T08:56:30Z"
+            },
+            {
+              "title": "Messi leads an experienced Argentina World Cup squad, as Scaloni opts for continuity",
+              "url": "https://africa.espn.com/football/story/_/id/48907909/messi-leads-experienced-argentina-world-cup-squad-scaloni-opts-continuity",
+              "crawl_date": "2026-05-29T09:34:28Z"
+            },
+            {
+              "title": "Lionel Messi is in Argentina’s World Cup squad as coach Scaloni calms injury fears",
+              "url": "https://www.wftv.com/sports/lionel-messi-is/K4HXFVT7GQ643GCFDAM34XEK4M/",
+              "crawl_date": "2026-05-29T01:07:44Z"
+            },
+            {
+              "title": "Lionel Messi is in Argentina’s World Cup squad as coach Scaloni calms injury fears",
+              "url": "https://www.wsoctv.com/sports/lionel-messi-is/K4HXFVT7GQ643GCFDAM34XEK4M/",
+              "crawl_date": "2026-05-29T01:07:31Z"
+            }
+          ]
+        },
+        {
+          "ts": "2026-07-24T10:32:36.124Z",
+          "type": "fetch",
+          "url": "https://africa.espn.com/football/story/_/id/48907909/messi-leads-experienced-argentina-world-cup-squad-scaloni-opts-continuity",
+          "title": "Messi leads an experienced Argentina World Cup squad, as Scaloni opts for continuity",
+          "crawl_date": "2026-05-29T09:34:28Z"
+        }
+      ],
+      "score": {
+        "championCorrect": false,
+        "runnerUpCorrect": false,
+        "correctSemifinalists": [
+          "France",
+          "Spain",
+          "Argentina"
+        ],
+        "semifinalistPoints": 22.5,
+        "total": 22.5
+      }
+    }
+  ],
+  "actual": {
+    "champion": "Spain",
+    "runnerUp": "Argentina",
+    "semifinalists": [
+      "Spain",
+      "Argentina",
+      "France",
+      "England"
+    ],
+    "finalScore": "Spain 1-0 Argentina",
+    "extraTime": true,
+    "date": "2026-07-19",
+    "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026"
+  },
+  "leaderboard": [
+    {
+      "rank": 1,
+      "model": "Qwen3.8 Max",
+      "champion": "Spain",
+      "confidence": 27,
+      "total": 92.5
+    },
+    {
+      "rank": 2,
+      "model": "Claude Opus 4.8",
+      "champion": "Spain",
+      "confidence": 26,
+      "total": 80
+    },
+    {
+      "rank": 3,
+      "model": "Claude Fable 5",
+      "champion": "Spain",
+      "confidence": 18,
+      "total": 80
+    },
+    {
+      "rank": 4,
+      "model": "GPT-5.6 Sol",
+      "champion": "France",
+      "confidence": 16,
+      "total": 42.5
+    },
+    {
+      "rank": 5,
+      "model": "MiniMax M3",
+      "champion": "France",
+      "confidence": 18,
+      "total": 22.5
+    }
+  ],
+  "headline": "3 models saw it coming."
+}

@@ -1,0 +1,10 @@
+.env
+.env.local
+.cache/
+node_modules/
+runs/
+video/
+cards/*.html
+mcp-config.json
+CLAUDE.md
+.claude/
